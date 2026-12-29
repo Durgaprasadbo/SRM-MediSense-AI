@@ -1,0 +1,201 @@
+specialty_id,specialty_name,directory_type
+SP001,General Medicine,prototype specialty/service directory
+SP002,Family Medicine,prototype specialty/service directory
+SP003,Internal Medicine,prototype specialty/service directory
+SP004,Emergency Medicine,prototype specialty/service directory
+SP005,Geriatric Medicine,prototype specialty/service directory
+SP006,Preventive Medicine,prototype specialty/service directory
+SP007,Occupational Medicine,prototype specialty/service directory
+SP008,Sports Medicine,prototype specialty/service directory
+SP009,Travel Medicine,prototype specialty/service directory
+SP010,Adolescent Medicine,prototype specialty/service directory
+SP011,Cardiology,prototype specialty/service directory
+SP012,Interventional Cardiology,prototype specialty/service directory
+SP013,Electrophysiology,prototype specialty/service directory
+SP014,Heart Failure Medicine,prototype specialty/service directory
+SP015,Preventive Cardiology,prototype specialty/service directory
+SP016,Cardiac Imaging,prototype specialty/service directory
+SP017,Pediatric Cardiology,prototype specialty/service directory
+SP018,Cardiothoracic Surgery,prototype specialty/service directory
+SP019,Vascular Medicine,prototype specialty/service directory
+SP020,Hypertension Medicine,prototype specialty/service directory
+SP021,Pulmonology,prototype specialty/service directory
+SP022,Interventional Pulmonology,prototype specialty/service directory
+SP023,Sleep Medicine,prototype specialty/service directory
+SP024,Respiratory Medicine,prototype specialty/service directory
+SP025,Pediatric Pulmonology,prototype specialty/service directory
+SP026,Critical Care Medicine,prototype specialty/service directory
+SP027,Allergy and Immunology,prototype specialty/service directory
+SP028,Thoracic Surgery,prototype specialty/service directory
+SP029,Pulmonary Rehabilitation,prototype specialty/service directory
+SP030,Lung Transplant Medicine,prototype specialty/service directory
+SP031,Gastroenterology,prototype specialty/service directory
+SP032,Hepatology,prototype specialty/service directory
+SP033,Interventional Gastroenterology,prototype specialty/service directory
+SP034,Pancreatology,prototype specialty/service directory
+SP035,Inflammatory Bowel Disease,prototype specialty/service directory
+SP036,Neurogastroenterology,prototype specialty/service directory
+SP037,Pediatric Gastroenterology,prototype specialty/service directory
+SP038,Hepatobiliary Surgery,prototype specialty/service directory
+SP039,Colorectal Surgery,prototype specialty/service directory
+SP040,Advanced Endoscopy,prototype specialty/service directory
+SP041,Neurology,prototype specialty/service directory
+SP042,Stroke Medicine,prototype specialty/service directory
+SP043,Epileptology,prototype specialty/service directory
+SP044,Movement Disorders,prototype specialty/service directory
+SP045,Neuromuscular Medicine,prototype specialty/service directory
+SP046,Multiple Sclerosis Care,prototype specialty/service directory
+SP047,Behavioral Neurology,prototype specialty/service directory
+SP048,Neuroimmunology,prototype specialty/service directory
+SP049,Neurocritical Care,prototype specialty/service directory
+SP050,Pediatric Neurology,prototype specialty/service directory
+SP051,Neurosurgery,prototype specialty/service directory
+SP052,Spine Surgery,prototype specialty/service directory
+SP053,Functional Neurosurgery,prototype specialty/service directory
+SP054,Neuro-Oncology,prototype specialty/service directory
+SP055,Cerebrovascular Neurosurgery,prototype specialty/service directory
+SP056,Nephrology,prototype specialty/service directory
+SP057,Interventional Nephrology,prototype specialty/service directory
+SP058,Dialysis Medicine,prototype specialty/service directory
+SP059,Kidney Transplant Medicine,prototype specialty/service directory
+SP060,Pediatric Nephrology,prototype specialty/service directory
+SP061,Urology,prototype specialty/service directory
+SP062,Urologic Oncology,prototype specialty/service directory
+SP063,Endourology,prototype specialty/service directory
+SP064,Female Urology,prototype specialty/service directory
+SP065,Andrology,prototype specialty/service directory
+SP066,Reconstructive Urology,prototype specialty/service directory
+SP067,Pediatric Urology,prototype specialty/service directory
+SP068,Renal Transplant Surgery,prototype specialty/service directory
+SP069,Robotic Urology,prototype specialty/service directory
+SP070,Urodynamics,prototype specialty/service directory
+SP071,Endocrinology,prototype specialty/service directory
+SP072,Diabetology,prototype specialty/service directory
+SP073,Thyroid Medicine,prototype specialty/service directory
+SP074,Metabolic Bone Disease,prototype specialty/service directory
+SP075,Reproductive Endocrinology,prototype specialty/service directory
+SP076,Pediatric Endocrinology,prototype specialty/service directory
+SP077,Obesity Medicine,prototype specialty/service directory
+SP078,Lipid Medicine,prototype specialty/service directory
+SP079,Adrenal Disorders,prototype specialty/service directory
+SP080,Pituitary Disorders,prototype specialty/service directory
+SP081,Rheumatology,prototype specialty/service directory
+SP082,Clinical Immunology,prototype specialty/service directory
+SP083,Osteoporosis Medicine,prototype specialty/service directory
+SP084,Autoimmune Disease Medicine,prototype specialty/service directory
+SP085,Arthritis Care,prototype specialty/service directory
+SP086,Pediatric Rheumatology,prototype specialty/service directory
+SP087,Musculoskeletal Medicine,prototype specialty/service directory
+SP088,Pain Medicine,prototype specialty/service directory
+SP089,Physical Medicine and Rehabilitation,prototype specialty/service directory
+SP090,Rehabilitation Medicine,prototype specialty/service directory
+SP091,Orthopedics,prototype specialty/service directory
+SP092,Joint Replacement Surgery,prototype specialty/service directory
+SP093,Sports Orthopedics,prototype specialty/service directory
+SP094,Spine Orthopedics,prototype specialty/service directory
+SP095,Pediatric Orthopedics,prototype specialty/service directory
+SP096,Hand Surgery,prototype specialty/service directory
+SP097,Foot and Ankle Surgery,prototype specialty/service directory
+SP098,Shoulder Surgery,prototype specialty/service directory
+SP099,Trauma Orthopedics,prototype specialty/service directory
+SP100,Orthopedic Oncology,prototype specialty/service directory
+SP101,Arthroscopy,prototype specialty/service directory
+SP102,Musculoskeletal Oncology,prototype specialty/service directory
+SP103,General Surgery,prototype specialty/service directory
+SP104,Laparoscopic Surgery,prototype specialty/service directory
+SP105,Robotic Surgery,prototype specialty/service directory
+SP106,Bariatric Surgery,prototype specialty/service directory
+SP107,Breast Surgery,prototype specialty/service directory
+SP108,Endocrine Surgery,prototype specialty/service directory
+SP109,Hepatobiliary Surgery Service,prototype specialty/service directory
+SP110,Colorectal Surgery Service,prototype specialty/service directory
+SP111,Surgical Oncology,prototype specialty/service directory
+SP112,Trauma Surgery,prototype specialty/service directory
+SP113,Acute Care Surgery,prototype specialty/service directory
+SP114,Transplant Surgery,prototype specialty/service directory
+SP115,Pediatric Surgery,prototype specialty/service directory
+SP116,Vascular Surgery,prototype specialty/service directory
+SP117,Thoracic Surgery Service,prototype specialty/service directory
+SP118,Dermatology,prototype specialty/service directory
+SP119,Dermatologic Surgery,prototype specialty/service directory
+SP120,Cosmetic Dermatology,prototype specialty/service directory
+SP121,Pediatric Dermatology,prototype specialty/service directory
+SP122,Dermatopathology,prototype specialty/service directory
+SP123,Hair and Scalp Medicine,prototype specialty/service directory
+SP124,Aesthetic Medicine,prototype specialty/service directory
+SP125,Allergy Dermatology,prototype specialty/service directory
+SP126,Contact Dermatitis Service,prototype specialty/service directory
+SP127,Photodermatology,prototype specialty/service directory
+SP128,Ophthalmology,prototype specialty/service directory
+SP129,Cataract Surgery,prototype specialty/service directory
+SP130,Cornea Service,prototype specialty/service directory
+SP131,Retina Service,prototype specialty/service directory
+SP132,Glaucoma Service,prototype specialty/service directory
+SP133,Neuro-Ophthalmology,prototype specialty/service directory
+SP134,Pediatric Ophthalmology,prototype specialty/service directory
+SP135,Oculoplastic Surgery,prototype specialty/service directory
+SP136,Uveitis Service,prototype specialty/service directory
+SP137,Ophthalmic Oncology,prototype specialty/service directory
+SP138,Refractive Surgery,prototype specialty/service directory
+SP139,Otolaryngology ENT,prototype specialty/service directory
+SP140,Rhinology,prototype specialty/service directory
+SP141,Otology,prototype specialty/service directory
+SP142,Neurotology,prototype specialty/service directory
+SP143,Laryngology,prototype specialty/service directory
+SP144,Pediatric ENT,prototype specialty/service directory
+SP145,Head and Neck Surgery,prototype specialty/service directory
+SP146,Facial Plastic Surgery,prototype specialty/service directory
+SP147,Audiology,prototype specialty/service directory
+SP148,Vestibular Medicine,prototype specialty/service directory
+SP149,Obstetrics,prototype specialty/service directory
+SP150,Gynecology,prototype specialty/service directory
+SP151,Maternal-Fetal Medicine,prototype specialty/service directory
+SP152,Gynecologic Oncology,prototype specialty/service directory
+SP153,Reproductive Medicine,prototype specialty/service directory
+SP154,Infertility Medicine,prototype specialty/service directory
+SP155,Urogynecology,prototype specialty/service directory
+SP156,Menopause Medicine,prototype specialty/service directory
+SP157,Pediatric and Adolescent Gynecology,prototype specialty/service directory
+SP158,Minimally Invasive Gynecology,prototype specialty/service directory
+SP159,High-Risk Pregnancy Care,prototype specialty/service directory
+SP160,Pediatrics,prototype specialty/service directory
+SP161,Neonatology,prototype specialty/service directory
+SP162,Pediatric Critical Care,prototype specialty/service directory
+SP163,Pediatric Emergency Medicine,prototype specialty/service directory
+SP164,Pediatric Infectious Diseases,prototype specialty/service directory
+SP165,Pediatric Hematology,prototype specialty/service directory
+SP166,Pediatric Oncology,prototype specialty/service directory
+SP167,Pediatric Surgery Service,prototype specialty/service directory
+SP168,Pediatric Pulmonology Service,prototype specialty/service directory
+SP169,Pediatric Allergy Service,prototype specialty/service directory
+SP170,Psychiatry,prototype specialty/service directory
+SP171,Child and Adolescent Psychiatry,prototype specialty/service directory
+SP172,Geriatric Psychiatry,prototype specialty/service directory
+SP173,Addiction Psychiatry,prototype specialty/service directory
+SP174,Consultation-Liaison Psychiatry,prototype specialty/service directory
+SP175,Neuropsychiatry,prototype specialty/service directory
+SP176,Psychosomatic Medicine,prototype specialty/service directory
+SP177,Community Psychiatry,prototype specialty/service directory
+SP178,Forensic Psychiatry,prototype specialty/service directory
+SP179,Psychotherapy Services,prototype specialty/service directory
+SP180,Hematology,prototype specialty/service directory
+SP181,Clinical Hematology,prototype specialty/service directory
+SP182,Transfusion Medicine,prototype specialty/service directory
+SP183,Hematologic Oncology,prototype specialty/service directory
+SP184,Bone Marrow Transplantation,prototype specialty/service directory
+SP185,Pediatric Hematology Service,prototype specialty/service directory
+SP186,Coagulation Medicine,prototype specialty/service directory
+SP187,Hemostasis and Thrombosis,prototype specialty/service directory
+SP188,Laboratory Hematology,prototype specialty/service directory
+SP189,Cell Therapy,prototype specialty/service directory
+SP190,Medical Oncology,prototype specialty/service directory
+SP191,Radiation Oncology,prototype specialty/service directory
+SP192,Surgical Oncology Service,prototype specialty/service directory
+SP193,Breast Oncology,prototype specialty/service directory
+SP194,Gastrointestinal Oncology,prototype specialty/service directory
+SP195,Genitourinary Oncology,prototype specialty/service directory
+SP196,Gynecologic Oncology Service,prototype specialty/service directory
+SP197,Head and Neck Oncology,prototype specialty/service directory
+SP198,Thoracic Oncology,prototype specialty/service directory
+SP199,Neuro-Oncology Service,prototype specialty/service directory
+SP200,Pediatric Oncology Service,prototype specialty/service directory

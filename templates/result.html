@@ -1,0 +1,19 @@
+<!doctype html><html><head><meta charset="utf-8"><title>Prediction & Doctors</title><link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}"></head><body>
+<div class="container"><header><h1>Prediction & Specialist Recommendation</h1><p>Department: <strong>{{ department }}</strong></p></header>
+<section class="card"><h2>Model Results</h2><div class="predictions">{% for p in top_diseases %}<div class="prediction"><strong>{{ p.disease }}</strong><span>{{ p.confidence }}%</span></div>{% endfor %}</div><p><strong>Reported symptoms:</strong> {{ selected_symptoms|join(', ') }}</p>{% if key_symptoms %}<p><strong>Influential symptoms:</strong> {{ key_symptoms|join(', ') }}</p>{% endif %}</section>
+{% if advanced_top_diseases %}
+<section class="card">
+<h2>Advanced ML Top-5 Predictions</h2>
+<p>Random Forest model using the selected symptom features.</p>
+<div class="predictions">
+{% for p in advanced_top_diseases %}
+<div class="prediction">
+<strong>{{ p.disease }}</strong>
+<span>{{ p.confidence }}%</span>
+</div>
+{% endfor %}
+</div>
+</section>
+{% endif %}
+<section class="card"><div class="section-head"><h2>Available Specialists</h2><a class="link" href="{{ url_for('doctors_page', department=department) }}">View all specialists</a></div><div class="doctor-grid">{% for d in doctors %}<article class="doctor"><h3>{{ d.doctor_name }}</h3><p>{{ d.qualification }} · {{ d.years_experience }} years</p><p>{{ d.opd_days }} · {{ d.opd_time }}</p><p>{{ d.hospital }}</p><a class="btn small" href="{{ url_for('book_appointment', doctor_id=d.doctor_id) }}">Book Appointment</a></article>{% endfor %}</div></section>
+<a class="secondary" href="{{ url_for('index') }}">← New Symptom Check</a></div></body></html>

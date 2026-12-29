@@ -1,0 +1,8 @@
+<!doctype html><html><head><meta charset="utf-8"><title>Appointments</title><link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}"></head><body><div class="container"><header><h1>Appointment Records</h1><p>Project booking records</p></header><section class="card"><div style="overflow:auto"><table style="width:100%;border-collapse:collapse"><tr><th>ID</th><th>Patient</th><th>Doctor</th><th>Department</th><th>Date</th><th>Time</th><th>Status</th><th>Action</th></tr>{% for a in appointments %}<tr><td>{{ a.appointment_id }}</td><td>{{ a.patient_name }}</td><td>{{ a.doctor_name }}</td><td>{{ a.department }}</td><td>{{ a.appointment_date }}</td><td>{{ a.appointment_time }}</td><td>{{ a.status or "BOOKED" }}</td><td>{% if (a.status or "BOOKED") not in ["CANCELLED","COMPLETED"] %}
+<form method="post" action="{{ url_for("cancel_appointment", appointment_id=a.appointment_id) }}" style="display:inline"><input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+<button class="btn small" type="submit">Cancel</button>
+</form>
+<form method="post" action="{{ url_for("complete_appointment", appointment_id=a.appointment_id) }}" style="display:inline"><input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+<button class="btn small" type="submit">Complete</button>
+</form>
+{% endif %}</td></tr>{% else %}<tr><td colspan="8">No appointments yet.</td></tr>{% endfor %}</table></div></section><a class="secondary" href="{{ url_for('index') }}">← Home</a></div></body></html>

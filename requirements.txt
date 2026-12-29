@@ -1,0 +1,35 @@
+# ============================
+# SRM Symptom Checker Project
+# Requirements
+# ============================
+
+Flask==3.0.3
+pandas==2.2.2
+numpy==2.1.1
+scikit-learn==1.5.1
+joblib==1.4.2
+
+# Optional (recommended for production)
+gunicorn==22.0.0
+
+# Optional (for explainable AI)
+shap==0.46.0
+
+# Optional (for charts & evaluation)
+matplotlib==3.9.2
+seaborn==0.13.2
+
+# Optional (export reports)
+reportlab==4.2.2
+
+# Optional (environment variables)
+python-dotenv==1.0.1
+
+# ============================
+# Chatbot add-on
+# ============================
+# Required for the keyword-based chatbot (/chat) — no extra installs needed,
+# it only uses packages already listed above.
+
+# Required only for the ReAct agent (/chat-agent):
+anthropic==0.39.0

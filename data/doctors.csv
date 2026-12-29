@@ -1,0 +1,97 @@
+doctor_id,doctor_name,department,qualification,years_experience,opd_days,opd_time,hospital
+DOC001,Dr. Sneha Subramanian,General Medicine,MD General Medicine,6,Mon-Sat,09:00-12:00,SRM Global Hospital
+DOC002,Dr. Kavitha Venkatesh,General Medicine,MD General Medicine,11,Mon-Sat,09:00-12:00,SRM Global Hospital
+DOC003,Dr. Radha Nathan,General Medicine,MD General Medicine,12,Mon-Sat,14:00-17:00,SRM Global Hospital
+DOC004,Dr. Vikram Menon,Pulmonology,DM Pulmonology,6,Mon-Wed-Fri,14:00-17:00,SRM Global Hospital
+DOC005,Dr. Naveen Raman,Pulmonology,DM Pulmonology,22,Mon-Fri,11:00-14:00,SRM Global Hospital
+DOC006,Dr. Sneha Sharma,Pulmonology,DM Pulmonology,8,Mon-Wed-Fri,11:00-14:00,SRM Global Hospital
+DOC007,Dr. Vikram Rao,Gastroenterology,DM Gastroenterology,11,Tue-Sat,09:00-12:00,SRM Global Hospital
+DOC008,Dr. Suresh Nair,Gastroenterology,DM Gastroenterology,11,Tue-Sun,14:00-17:00,SRM Global Hospital
+DOC009,Dr. Sowmya Rao,Gastroenterology,DM Gastroenterology,19,Tue-Sat,11:00-14:00,SRM Global Hospital
+DOC010,Dr. Mohan Menon,ENT,MS ENT,7,Mon-Wed-Fri,11:00-14:00,SRM Global Hospital
+DOC011,Dr. Swathi Prasad,ENT,MS ENT,14,Mon-Wed-Fri,09:00-12:00,SRM Global Hospital
+DOC012,Dr. Harish Narayanan,ENT,MS ENT,15,Mon-Fri,15:00-18:00,SRM Global Hospital
+DOC013,Dr. Kavitha Nathan,Cardiology,DM Cardiology,22,Mon-Wed-Fri,13:00-16:00,SRM Global Hospital
+DOC014,Dr. Nithya Nair,Cardiology,DM Cardiology,20,Mon-Wed-Fri,15:00-18:00,SRM Global Hospital
+DOC015,Dr. Ramesh Pillai,Cardiology,DM Cardiology,20,"Mon,Wed,Fri,Sat",09:00-12:00,SRM Global Hospital
+DOC016,Dr. Prakash Rao,Neurology,DM Neurology,19,Tue-Sat,14:00-17:00,SRM Global Hospital
+DOC017,Dr. Priya Prasad,Neurology,DM Neurology,16,Mon-Fri,09:00-12:00,SRM Global Hospital
+DOC018,Dr. Kavitha Singh,Neurology,DM Neurology,14,Mon-Fri,10:00-13:00,SRM Global Hospital
+DOC019,Dr. Pooja Rangan,Endocrinology,DM Endocrinology,7,Mon-Fri,15:00-18:00,SRM Global Hospital
+DOC020,Dr. Shalini Chandran,Endocrinology,DM Endocrinology,18,Mon-Wed-Fri,11:00-14:00,SRM Global Hospital
+DOC021,Dr. Nithya Subramanian,Endocrinology,DM Endocrinology,12,Mon-Fri,09:00-12:00,SRM Global Hospital
+DOC022,Dr. Rajesh Menon,General Surgery,MS General Surgery,12,Mon-Sat,15:00-18:00,SRM Global Hospital
+DOC023,Dr. Sanjay Krishnan,General Surgery,MS General Surgery,5,Mon-Fri,14:00-17:00,SRM Global Hospital
+DOC024,Dr. Swathi Chandran,Urology,MCh Urology,21,Mon-Wed-Fri,08:00-11:00,SRM Global Hospital
+DOC025,Dr. Pooja Subramanian,Urology,MCh Urology,17,Tue-Sun,09:00-12:00,SRM Global Hospital
+DOC026,Dr. Pooja Raman,Dermatology,MD Dermatology,11,Mon-Sat,10:00-13:00,SRM Global Hospital
+DOC027,Dr. Deepa Iyer,Dermatology,MD Dermatology,15,Mon-Wed-Fri,08:00-11:00,SRM Global Hospital
+DOC028,Dr. Arvind Rao,Dermatology,MD Dermatology,9,Mon-Wed-Fri,09:00-12:00,SRM Global Hospital
+DOC029,Dr. Priya Nathan,Orthopedics,MS Orthopedics,11,Mon-Wed-Fri,14:00-17:00,SRM Global Hospital
+DOC030,Dr. Sanjay Balakrishnan,Orthopedics,MS Orthopedics,16,Tue-Sun,09:00-12:00,SRM Global Hospital
+DOC031,Dr. Vinod Prasad,Orthopedics,MS Orthopedics,20,Tue-Sun,11:00-14:00,SRM Global Hospital
+DOC032,Dr. Rajesh Iyer,Ophthalmology,MS Ophthalmology,15,"Mon,Wed,Fri,Sat",11:00-14:00,SRM Global Hospital
+DOC033,Dr. Deepa Venkatesh,Ophthalmology,MS Ophthalmology,5,Mon-Fri,13:00-16:00,SRM Global Hospital
+DOC034,Dr. Arvind Venkatesh,Hematology,DM Hematology,14,"Mon,Wed,Fri,Sat",09:00-12:00,SRM Global Hospital
+DOC035,Dr. Nithya Narayanan,Hematology,DM Hematology,16,Mon-Fri,13:00-16:00,SRM Global Hospital
+DOC036,Dr. Karthik Menon,Gynecology,MD Gynecology,17,"Mon,Wed,Fri,Sat",10:00-13:00,SRM Global Hospital
+DOC037,Dr. Vinod Balakrishnan,Gynecology,MD Gynecology,5,Mon-Sat,11:00-14:00,SRM Global Hospital
+DOC038,Dr. Shalini Singh,Gynecology,MD Gynecology,16,Tue-Sun,13:00-16:00,SRM Global Hospital
+DOC039,Dr. Lakshmi Menon,Psychiatry,MD Psychiatry,8,Mon-Fri,15:00-18:00,SRM Global Hospital
+DOC040,Dr. Anand Singh,Psychiatry,MD Psychiatry,20,Mon-Wed-Fri,08:00-11:00,SRM Global Hospital
+DOC041,Dr. Nithya Nathan,Pediatrics,MD Pediatrics,8,Tue-Sun,10:00-13:00,SRM Global Hospital
+DOC042,Dr. Deepa Sundaram,Pediatrics,MD Pediatrics,15,Mon-Sat,14:00-17:00,SRM Global Hospital
+DOC043,Dr. Pooja Nathan,Pediatrics,MD Pediatrics,10,Mon-Fri,09:00-13:00,SRM Global Hospital
+DOC044,Dr. Arjun Chandra,General Medicine,MD General Medicine,13,Mon-Fri,10:00-13:00,SRM Global Hospital
+DOC045,Dr. Manoj Rao,General Medicine,MD General Medicine,22,Mon-Sat,14:00-17:00,SRM Global Hospital
+DOC046,Dr. Arjun Rao,General Medicine,MD General Medicine,11,Mon-Fri,08:00-11:00,SRM Global Hospital
+DOC047,Dr. Manoj Kapoor,Pulmonology,DM Pulmonology,22,Tue-Sun,10:00-13:00,SRM Global Hospital
+DOC048,Dr. Nandini Menon,Pulmonology,DM Pulmonology,5,Mon-Fri,14:00-17:00,SRM Global Hospital
+DOC049,Dr. Pooja Iyer,Pulmonology,DM Pulmonology,11,Tue-Sat,09:00-12:00,SRM Global Hospital
+DOC050,Dr. Siddharth Rao,Gastroenterology,DM Gastroenterology,16,Tue-Sat,11:00-14:00,SRM Global Hospital
+DOC051,Dr. Manoj Pillai,Gastroenterology,DM Gastroenterology,22,Mon-Sat,14:00-17:00,SRM Global Hospital
+DOC052,Dr. Amit Menon,Gastroenterology,DM Gastroenterology,16,Mon-Wed-Fri,10:00-13:00,SRM Global Hospital
+DOC053,Dr. Arjun Kapoor,ENT,MS ENT,12,Tue-Sat,09:00-12:00,SRM Global Hospital
+DOC054,Dr. Aditya Krishnan,ENT,MS ENT,13,Tue-Sun,13:00-16:00,SRM Global Hospital
+DOC055,Dr. Karthik Reddy,ENT,MS ENT,11,"Mon,Wed,Fri,Sat",11:00-14:00,SRM Global Hospital
+DOC056,Dr. Varun Kapoor,Cardiology,DM Cardiology,10,Mon-Wed-Fri,10:00-13:00,SRM Global Hospital
+DOC057,Dr. Nikhil Krishnan,Cardiology,DM Cardiology,13,"Mon,Wed,Fri,Sat",10:00-13:00,SRM Global Hospital
+DOC058,Dr. Ananya Nair,Cardiology,DM Cardiology,6,Tue-Sat,14:00-17:00,SRM Global Hospital
+DOC059,Dr. Aishwarya Nair,Neurology,DM Neurology,15,Mon-Fri,15:00-18:00,SRM Global Hospital
+DOC060,Dr. Swati Pillai,Neurology,DM Neurology,9,Tue-Sat,09:00-13:00,SRM Global Hospital
+DOC061,Dr. Manoj Das,Neurology,DM Neurology,22,Tue-Sat,14:00-17:00,SRM Global Hospital
+DOC062,Dr. Meera Nair,Endocrinology,DM Endocrinology,9,Mon-Wed-Fri,15:00-18:00,SRM Global Hospital
+DOC063,Dr. Arjun Narayanan,Endocrinology,DM Endocrinology,8,Mon-Fri,09:00-13:00,SRM Global Hospital
+DOC064,Dr. Nandini Rao,Endocrinology,DM Endocrinology,17,Tue-Sun,15:00-18:00,SRM Global Hospital
+DOC065,Dr. Divya Narayanan,General Surgery,MS General Surgery,5,"Mon,Wed,Fri,Sat",09:00-12:00,SRM Global Hospital
+DOC066,Dr. Swati Reddy,General Surgery,MS General Surgery,8,Tue-Sat,14:00-17:00,SRM Global Hospital
+DOC067,Dr. Nikhil Sharma,General Surgery,MS General Surgery,13,Mon-Wed-Fri,09:00-13:00,SRM Global Hospital
+DOC068,Dr. Ravi Menon,General Surgery,MS General Surgery,21,Mon-Wed-Fri,10:00-13:00,SRM Global Hospital
+DOC069,Dr. Karthik Singh,Urology,MCh Urology,10,Mon-Wed-Fri,08:00-11:00,SRM Global Hospital
+DOC070,Dr. Shreya Sharma,Urology,MCh Urology,8,Tue-Sat,11:00-14:00,SRM Global Hospital
+DOC071,Dr. Arjun Nair,Urology,MCh Urology,7,Mon-Sat,15:00-18:00,SRM Global Hospital
+DOC072,Dr. Amit Singh,Urology,MCh Urology,9,Mon-Fri,15:00-18:00,SRM Global Hospital
+DOC073,Dr. Rahul Das,Dermatology,MD Dermatology,18,Mon-Fri,10:00-13:00,SRM Global Hospital
+DOC074,Dr. Kavya Kapoor,Dermatology,MD Dermatology,16,Tue-Sun,15:00-18:00,SRM Global Hospital
+DOC075,Dr. Rohan Nair,Dermatology,MD Dermatology,7,Tue-Sat,08:00-11:00,SRM Global Hospital
+DOC076,Dr. Varun Nair,Orthopedics,MS Orthopedics,5,Mon-Sat,08:00-11:00,SRM Global Hospital
+DOC077,Dr. Aditya Sharma,Orthopedics,MS Orthopedics,15,Mon-Sat,10:00-13:00,SRM Global Hospital
+DOC078,Dr. Amit Iyer,Orthopedics,MS Orthopedics,20,Mon-Fri,15:00-18:00,SRM Global Hospital
+DOC079,Dr. Neha Rao,Ophthalmology,MS Ophthalmology,8,"Mon,Wed,Fri,Sat",14:00-17:00,SRM Global Hospital
+DOC080,Dr. Kavya Krishnan,Ophthalmology,MS Ophthalmology,19,"Mon,Wed,Fri,Sat",08:00-11:00,SRM Global Hospital
+DOC081,Dr. Arjun Krishnan,Ophthalmology,MS Ophthalmology,15,Mon-Sat,10:00-13:00,SRM Global Hospital
+DOC082,Dr. Rohan Das,Ophthalmology,MS Ophthalmology,19,Mon-Fri,14:00-17:00,SRM Global Hospital
+DOC083,Dr. Rahul Pillai,Hematology,DM Hematology,12,Mon-Sat,15:00-18:00,SRM Global Hospital
+DOC084,Dr. Aditya Singh,Hematology,DM Hematology,12,Mon-Fri,14:00-17:00,SRM Global Hospital
+DOC085,Dr. Shreya Nair,Hematology,DM Hematology,17,Mon-Sat,09:00-13:00,SRM Global Hospital
+DOC086,Dr. Ananya Krishnan,Hematology,DM Hematology,13,Tue-Sun,11:00-14:00,SRM Global Hospital
+DOC087,Dr. Riya Chandra,Gynecology,MD Gynecology,22,"Mon,Wed,Fri,Sat",15:00-18:00,SRM Global Hospital
+DOC088,Dr. Rohan Menon,Gynecology,MD Gynecology,11,Mon-Sat,08:00-11:00,SRM Global Hospital
+DOC089,Dr. Ananya Sharma,Gynecology,MD Gynecology,20,Mon-Wed-Fri,09:00-13:00,SRM Global Hospital
+DOC090,Dr. Amit Rao,Psychiatry,MD Psychiatry,10,Mon-Sat,09:00-12:00,SRM Global Hospital
+DOC091,Dr. Varun Prasad,Psychiatry,MD Psychiatry,6,Mon-Wed-Fri,09:00-12:00,SRM Global Hospital
+DOC092,Dr. Swati Prasad,Psychiatry,MD Psychiatry,21,Tue-Sat,11:00-14:00,SRM Global Hospital
+DOC093,Dr. Ravi Chandra,Psychiatry,MD Psychiatry,15,Mon-Fri,11:00-14:00,SRM Global Hospital
+DOC094,Dr. Ishita Kapoor,Pediatrics,MD Pediatrics,14,Tue-Sun,13:00-16:00,SRM Global Hospital
+DOC095,Dr. Arjun Pillai,Pediatrics,MD Pediatrics,8,Mon-Sat,10:00-13:00,SRM Global Hospital
+DOC096,Dr. Ishita Reddy,Pediatrics,MD Pediatrics,7,Mon-Fri,13:00-16:00,SRM Global Hospital

@@ -1,0 +1,11 @@
+{
+  "rows": 3150,
+  "classes": 63,
+  "symptoms": 107,
+  "models": [
+    "Logistic Regression",
+    "SVM",
+    "Random Forest",
+    "XGBoost"
+  ]
+}

@@ -1,0 +1,301 @@
+<!doctype html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <title>Admin Dashboard</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+
+    <style>
+        .admin-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 20px;
+        }
+
+        .admin-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 18px;
+            margin: 25px 0;
+        }
+
+        .stat-card {
+            background: white;
+            border-radius: 14px;
+            padding: 22px;
+            box-shadow: 0 5px 18px rgba(0,0,0,0.08);
+        }
+
+        .stat-card h3 {
+            margin: 0 0 8px;
+            font-size: 15px;
+            color: #64748b;
+        }
+
+        .stat-card .number {
+            font-size: 30px;
+            font-weight: 700;
+            color: #123f73;
+        }
+
+        .admin-section {
+            background: white;
+            border-radius: 14px;
+            padding: 24px;
+            margin-top: 22px;
+            box-shadow: 0 5px 18px rgba(0,0,0,0.08);
+        }
+
+        .admin-table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        .admin-table th,
+        .admin-table td {
+            padding: 12px;
+            border-bottom: 1px solid #e5e7eb;
+            text-align: left;
+        }
+
+        .admin-table th {
+            background: #f8fafc;
+        }
+
+        .status {
+            font-weight: 600;
+        }
+
+        .status.BOOKED {
+            color: #2563eb;
+        }
+
+        .status.COMPLETED {
+            color: #16a34a;
+        }
+
+        .status.CANCELLED {
+            color: #dc2626;
+        }
+
+        .department-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 12px;
+        }
+
+        .department-card {
+            padding: 15px;
+            background: #f8fafc;
+            border-radius: 10px;
+        }
+
+        .admin-actions {
+            display: flex;
+            gap: 12px;
+            flex-wrap: wrap;
+        }
+
+        @media (max-width: 900px) {
+            .admin-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .department-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 600px) {
+            .admin-grid,
+            .department-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <header class="admin-header">
+        <div>
+            <h1>Admin Dashboard</h1>
+            <p>
+                Welcome, <strong>{{ admin_username }}</strong>
+            </p>
+        </div>
+
+        <div class="admin-actions">
+            <a class="btn" href="{{ url_for('dashboard') }}">
+                Analytics
+            </a>
+
+            <a class="secondary" href="{{ url_for('admin_logout') }}">
+                Logout
+            </a>
+        </div>
+    </header>
+
+
+    <section class="admin-grid">
+
+        <div class="stat-card">
+            <h3>Total Doctors</h3>
+            <div class="number">{{ total_doctors }}</div>
+        </div>
+
+        <div class="stat-card">
+            <h3>Total Appointments</h3>
+            <div class="number">{{ total_appointments }}</div>
+        </div>
+
+        <div class="stat-card">
+            <h3>Active Bookings</h3>
+            <div class="number">{{ booked_appointments }}</div>
+        </div>
+
+        <div class="stat-card">
+            <h3>Completed</h3>
+            <div class="number">{{ completed_appointments }}</div>
+        </div>
+
+    </section>
+
+
+    <section class="admin-grid">
+
+        <div class="stat-card">
+            <h3>Cancelled</h3>
+            <div class="number">{{ cancelled_appointments }}</div>
+        </div>
+
+        <div class="stat-card">
+            <h3>Departments</h3>
+            <div class="number">{{ total_departments }}</div>
+        </div>
+
+        <div class="stat-card">
+            <h3>Model Diseases</h3>
+            <div class="number">{{ model_diseases }}</div>
+        </div>
+
+        <div class="stat-card">
+            <h3>Model Symptoms</h3>
+            <div class="number">{{ model_symptoms }}</div>
+        </div>
+
+    </section>
+
+
+    <section class="admin-section">
+
+        <h2>Department Demand</h2>
+
+        <div class="department-grid">
+
+            {% for item in department_counts %}
+
+            <div class="department-card">
+                <strong>{{ item.department }}</strong>
+                <br>
+                {{ item.count }} appointments
+            </div>
+
+            {% endfor %}
+
+        </div>
+
+    </section>
+
+
+    <section class="admin-section">
+
+        <h2>Recent Appointments</h2>
+
+        <table class="admin-table">
+
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Patient</th>
+                    <th>Doctor</th>
+                    <th>Department</th>
+                    <th>Date</th>
+                    <th>Time</th>
+                    <th>Status</th>
+                </tr>
+            </thead>
+
+            <tbody>
+
+            {% for a in recent_appointments %}
+
+                <tr>
+                    <td>{{ a.appointment_id }}</td>
+                    <td>{{ a.patient_name }}</td>
+                    <td>{{ a.doctor_name }}</td>
+                    <td>{{ a.department }}</td>
+                    <td>{{ a.appointment_date }}</td>
+                    <td>{{ a.appointment_time }}</td>
+                    <td class="status {{ a.status }}">
+                        {{ a.status }}
+                    </td>
+                </tr>
+
+            {% else %}
+
+                <tr>
+                    <td colspan="7">
+                        No appointments found.
+                    </td>
+                </tr>
+
+            {% endfor %}
+
+            </tbody>
+
+        </table>
+
+    </section>
+
+
+    <section class="admin-section">
+
+        <h2>System Information</h2>
+
+        <p>
+            <strong>Disease prediction classes:</strong>
+            {{ model_diseases }}
+        </p>
+
+        <p>
+            <strong>Symptom features:</strong>
+            {{ model_symptoms }}
+        </p>
+
+        <p>
+            <strong>Random Forest test accuracy:</strong>
+            88.10%
+        </p>
+
+        <p>
+            <strong>Random Forest weighted F1:</strong>
+            87.91%
+        </p>
+
+        <p>
+            These model metrics are experimental results from the
+            project's synthetic dataset and are not clinical validation.
+        </p>
+
+    </section>
+
+</div>
+
+</body>
+</html>

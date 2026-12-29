@@ -1,0 +1,501 @@
+doctor_id,doctor_name,specialty_id,specialty_name,qualification,years_experience,opd_days,opd_start,opd_end,hospital,status,directory_type
+DR0001,Demo Specialist 001,SP001,General Medicine,"MBBS, MD",10,Mon-Fri,09:00,13:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0002,Demo Specialist 002,SP002,Family Medicine,"MBBS, MS",17,Mon-Sat,10:00,14:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0003,Demo Specialist 003,SP003,Internal Medicine,"MBBS, DNB",24,Tue-Sat,11:00,15:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0004,Demo Specialist 004,SP004,Emergency Medicine,"MBBS, DM",3,Mon-Wed-Fri,12:00,16:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0005,Demo Specialist 005,SP005,Geriatric Medicine,"MBBS, MCh",10,Tue-Thu-Sat,08:00,12:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0006,Demo Specialist 006,SP006,Preventive Medicine,"MBBS, MRCP",17,Mon-Fri,09:00,13:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0007,Demo Specialist 007,SP007,Occupational Medicine,"MBBS, Fellowship",24,Mon-Sat,10:00,14:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0008,Demo Specialist 008,SP008,Sports Medicine,"MBBS, MD",3,Tue-Sat,11:00,15:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0009,Demo Specialist 009,SP009,Travel Medicine,"MBBS, MS",10,Mon-Wed-Fri,12:00,16:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0010,Demo Specialist 010,SP010,Adolescent Medicine,"MBBS, DNB",17,Tue-Thu-Sat,08:00,12:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0011,Demo Specialist 011,SP011,Cardiology,"MBBS, DM",24,Mon-Fri,09:00,13:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0012,Demo Specialist 012,SP012,Interventional Cardiology,"MBBS, MCh",3,Mon-Sat,10:00,14:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0013,Demo Specialist 013,SP013,Electrophysiology,"MBBS, MRCP",10,Tue-Sat,11:00,15:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0014,Demo Specialist 014,SP014,Heart Failure Medicine,"MBBS, Fellowship",17,Mon-Wed-Fri,12:00,16:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0015,Demo Specialist 015,SP015,Preventive Cardiology,"MBBS, MD",24,Tue-Thu-Sat,08:00,12:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0016,Demo Specialist 016,SP016,Cardiac Imaging,"MBBS, MS",3,Mon-Fri,09:00,13:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0017,Demo Specialist 017,SP017,Pediatric Cardiology,"MBBS, DNB",10,Mon-Sat,10:00,14:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0018,Demo Specialist 018,SP018,Cardiothoracic Surgery,"MBBS, DM",17,Tue-Sat,11:00,15:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0019,Demo Specialist 019,SP019,Vascular Medicine,"MBBS, MCh",24,Mon-Wed-Fri,12:00,16:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0020,Demo Specialist 020,SP020,Hypertension Medicine,"MBBS, MRCP",3,Tue-Thu-Sat,08:00,12:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0021,Demo Specialist 021,SP021,Pulmonology,"MBBS, Fellowship",10,Mon-Fri,09:00,13:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0022,Demo Specialist 022,SP022,Interventional Pulmonology,"MBBS, MD",17,Mon-Sat,10:00,14:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0023,Demo Specialist 023,SP023,Sleep Medicine,"MBBS, MS",24,Tue-Sat,11:00,15:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0024,Demo Specialist 024,SP024,Respiratory Medicine,"MBBS, DNB",3,Mon-Wed-Fri,12:00,16:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0025,Demo Specialist 025,SP025,Pediatric Pulmonology,"MBBS, DM",10,Tue-Thu-Sat,08:00,12:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0026,Demo Specialist 026,SP026,Critical Care Medicine,"MBBS, MCh",17,Mon-Fri,09:00,13:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0027,Demo Specialist 027,SP027,Allergy and Immunology,"MBBS, MRCP",24,Mon-Sat,10:00,14:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0028,Demo Specialist 028,SP028,Thoracic Surgery,"MBBS, Fellowship",3,Tue-Sat,11:00,15:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0029,Demo Specialist 029,SP029,Pulmonary Rehabilitation,"MBBS, MD",10,Mon-Wed-Fri,12:00,16:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0030,Demo Specialist 030,SP030,Lung Transplant Medicine,"MBBS, MS",17,Tue-Thu-Sat,08:00,12:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0031,Demo Specialist 031,SP031,Gastroenterology,"MBBS, DNB",24,Mon-Fri,09:00,13:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0032,Demo Specialist 032,SP032,Hepatology,"MBBS, DM",3,Mon-Sat,10:00,14:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0033,Demo Specialist 033,SP033,Interventional Gastroenterology,"MBBS, MCh",10,Tue-Sat,11:00,15:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0034,Demo Specialist 034,SP034,Pancreatology,"MBBS, MRCP",17,Mon-Wed-Fri,12:00,16:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0035,Demo Specialist 035,SP035,Inflammatory Bowel Disease,"MBBS, Fellowship",24,Tue-Thu-Sat,08:00,12:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0036,Demo Specialist 036,SP036,Neurogastroenterology,"MBBS, MD",3,Mon-Fri,09:00,13:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0037,Demo Specialist 037,SP037,Pediatric Gastroenterology,"MBBS, MS",10,Mon-Sat,10:00,14:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0038,Demo Specialist 038,SP038,Hepatobiliary Surgery,"MBBS, DNB",17,Tue-Sat,11:00,15:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0039,Demo Specialist 039,SP039,Colorectal Surgery,"MBBS, DM",24,Mon-Wed-Fri,12:00,16:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0040,Demo Specialist 040,SP040,Advanced Endoscopy,"MBBS, MCh",3,Tue-Thu-Sat,08:00,12:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0041,Demo Specialist 041,SP041,Neurology,"MBBS, MRCP",10,Mon-Fri,09:00,13:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0042,Demo Specialist 042,SP042,Stroke Medicine,"MBBS, Fellowship",17,Mon-Sat,10:00,14:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0043,Demo Specialist 043,SP043,Epileptology,"MBBS, MD",24,Tue-Sat,11:00,15:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0044,Demo Specialist 044,SP044,Movement Disorders,"MBBS, MS",3,Mon-Wed-Fri,12:00,16:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0045,Demo Specialist 045,SP045,Neuromuscular Medicine,"MBBS, DNB",10,Tue-Thu-Sat,08:00,12:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0046,Demo Specialist 046,SP046,Multiple Sclerosis Care,"MBBS, DM",17,Mon-Fri,09:00,13:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0047,Demo Specialist 047,SP047,Behavioral Neurology,"MBBS, MCh",24,Mon-Sat,10:00,14:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0048,Demo Specialist 048,SP048,Neuroimmunology,"MBBS, MRCP",3,Tue-Sat,11:00,15:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0049,Demo Specialist 049,SP049,Neurocritical Care,"MBBS, Fellowship",10,Mon-Wed-Fri,12:00,16:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0050,Demo Specialist 050,SP050,Pediatric Neurology,"MBBS, MD",17,Tue-Thu-Sat,08:00,12:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0051,Demo Specialist 051,SP051,Neurosurgery,"MBBS, MS",24,Mon-Fri,09:00,13:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0052,Demo Specialist 052,SP052,Spine Surgery,"MBBS, DNB",3,Mon-Sat,10:00,14:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0053,Demo Specialist 053,SP053,Functional Neurosurgery,"MBBS, DM",10,Tue-Sat,11:00,15:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0054,Demo Specialist 054,SP054,Neuro-Oncology,"MBBS, MCh",17,Mon-Wed-Fri,12:00,16:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0055,Demo Specialist 055,SP055,Cerebrovascular Neurosurgery,"MBBS, MRCP",24,Tue-Thu-Sat,08:00,12:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0056,Demo Specialist 056,SP056,Nephrology,"MBBS, Fellowship",3,Mon-Fri,09:00,13:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0057,Demo Specialist 057,SP057,Interventional Nephrology,"MBBS, MD",10,Mon-Sat,10:00,14:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0058,Demo Specialist 058,SP058,Dialysis Medicine,"MBBS, MS",17,Tue-Sat,11:00,15:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0059,Demo Specialist 059,SP059,Kidney Transplant Medicine,"MBBS, DNB",24,Mon-Wed-Fri,12:00,16:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0060,Demo Specialist 060,SP060,Pediatric Nephrology,"MBBS, DM",3,Tue-Thu-Sat,08:00,12:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0061,Demo Specialist 061,SP061,Urology,"MBBS, MCh",10,Mon-Fri,09:00,13:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0062,Demo Specialist 062,SP062,Urologic Oncology,"MBBS, MRCP",17,Mon-Sat,10:00,14:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0063,Demo Specialist 063,SP063,Endourology,"MBBS, Fellowship",24,Tue-Sat,11:00,15:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0064,Demo Specialist 064,SP064,Female Urology,"MBBS, MD",3,Mon-Wed-Fri,12:00,16:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0065,Demo Specialist 065,SP065,Andrology,"MBBS, MS",10,Tue-Thu-Sat,08:00,12:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0066,Demo Specialist 066,SP066,Reconstructive Urology,"MBBS, DNB",17,Mon-Fri,09:00,13:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0067,Demo Specialist 067,SP067,Pediatric Urology,"MBBS, DM",24,Mon-Sat,10:00,14:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0068,Demo Specialist 068,SP068,Renal Transplant Surgery,"MBBS, MCh",3,Tue-Sat,11:00,15:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0069,Demo Specialist 069,SP069,Robotic Urology,"MBBS, MRCP",10,Mon-Wed-Fri,12:00,16:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0070,Demo Specialist 070,SP070,Urodynamics,"MBBS, Fellowship",17,Tue-Thu-Sat,08:00,12:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0071,Demo Specialist 071,SP071,Endocrinology,"MBBS, MD",24,Mon-Fri,09:00,13:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0072,Demo Specialist 072,SP072,Diabetology,"MBBS, MS",3,Mon-Sat,10:00,14:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0073,Demo Specialist 073,SP073,Thyroid Medicine,"MBBS, DNB",10,Tue-Sat,11:00,15:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0074,Demo Specialist 074,SP074,Metabolic Bone Disease,"MBBS, DM",17,Mon-Wed-Fri,12:00,16:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0075,Demo Specialist 075,SP075,Reproductive Endocrinology,"MBBS, MCh",24,Tue-Thu-Sat,08:00,12:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0076,Demo Specialist 076,SP076,Pediatric Endocrinology,"MBBS, MRCP",3,Mon-Fri,09:00,13:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0077,Demo Specialist 077,SP077,Obesity Medicine,"MBBS, Fellowship",10,Mon-Sat,10:00,14:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0078,Demo Specialist 078,SP078,Lipid Medicine,"MBBS, MD",17,Tue-Sat,11:00,15:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0079,Demo Specialist 079,SP079,Adrenal Disorders,"MBBS, MS",24,Mon-Wed-Fri,12:00,16:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0080,Demo Specialist 080,SP080,Pituitary Disorders,"MBBS, DNB",3,Tue-Thu-Sat,08:00,12:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0081,Demo Specialist 081,SP081,Rheumatology,"MBBS, DM",10,Mon-Fri,09:00,13:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0082,Demo Specialist 082,SP082,Clinical Immunology,"MBBS, MCh",17,Mon-Sat,10:00,14:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0083,Demo Specialist 083,SP083,Osteoporosis Medicine,"MBBS, MRCP",24,Tue-Sat,11:00,15:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0084,Demo Specialist 084,SP084,Autoimmune Disease Medicine,"MBBS, Fellowship",3,Mon-Wed-Fri,12:00,16:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0085,Demo Specialist 085,SP085,Arthritis Care,"MBBS, MD",10,Tue-Thu-Sat,08:00,12:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0086,Demo Specialist 086,SP086,Pediatric Rheumatology,"MBBS, MS",17,Mon-Fri,09:00,13:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0087,Demo Specialist 087,SP087,Musculoskeletal Medicine,"MBBS, DNB",24,Mon-Sat,10:00,14:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0088,Demo Specialist 088,SP088,Pain Medicine,"MBBS, DM",3,Tue-Sat,11:00,15:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0089,Demo Specialist 089,SP089,Physical Medicine and Rehabilitation,"MBBS, MCh",10,Mon-Wed-Fri,12:00,16:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0090,Demo Specialist 090,SP090,Rehabilitation Medicine,"MBBS, MRCP",17,Tue-Thu-Sat,08:00,12:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0091,Demo Specialist 091,SP091,Orthopedics,"MBBS, Fellowship",24,Mon-Fri,09:00,13:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0092,Demo Specialist 092,SP092,Joint Replacement Surgery,"MBBS, MD",3,Mon-Sat,10:00,14:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0093,Demo Specialist 093,SP093,Sports Orthopedics,"MBBS, MS",10,Tue-Sat,11:00,15:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0094,Demo Specialist 094,SP094,Spine Orthopedics,"MBBS, DNB",17,Mon-Wed-Fri,12:00,16:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0095,Demo Specialist 095,SP095,Pediatric Orthopedics,"MBBS, DM",24,Tue-Thu-Sat,08:00,12:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0096,Demo Specialist 096,SP096,Hand Surgery,"MBBS, MCh",3,Mon-Fri,09:00,13:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0097,Demo Specialist 097,SP097,Foot and Ankle Surgery,"MBBS, MRCP",10,Mon-Sat,10:00,14:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0098,Demo Specialist 098,SP098,Shoulder Surgery,"MBBS, Fellowship",17,Tue-Sat,11:00,15:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0099,Demo Specialist 099,SP099,Trauma Orthopedics,"MBBS, MD",24,Mon-Wed-Fri,12:00,16:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0100,Demo Specialist 100,SP100,Orthopedic Oncology,"MBBS, MS",3,Tue-Thu-Sat,08:00,12:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0101,Demo Specialist 101,SP101,Arthroscopy,"MBBS, DNB",10,Mon-Fri,09:00,13:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0102,Demo Specialist 102,SP102,Musculoskeletal Oncology,"MBBS, DM",17,Mon-Sat,10:00,14:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0103,Demo Specialist 103,SP103,General Surgery,"MBBS, MCh",24,Tue-Sat,11:00,15:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0104,Demo Specialist 104,SP104,Laparoscopic Surgery,"MBBS, MRCP",3,Mon-Wed-Fri,12:00,16:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0105,Demo Specialist 105,SP105,Robotic Surgery,"MBBS, Fellowship",10,Tue-Thu-Sat,08:00,12:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0106,Demo Specialist 106,SP106,Bariatric Surgery,"MBBS, MD",17,Mon-Fri,09:00,13:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0107,Demo Specialist 107,SP107,Breast Surgery,"MBBS, MS",24,Mon-Sat,10:00,14:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0108,Demo Specialist 108,SP108,Endocrine Surgery,"MBBS, DNB",3,Tue-Sat,11:00,15:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0109,Demo Specialist 109,SP109,Hepatobiliary Surgery Service,"MBBS, DM",10,Mon-Wed-Fri,12:00,16:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0110,Demo Specialist 110,SP110,Colorectal Surgery Service,"MBBS, MCh",17,Tue-Thu-Sat,08:00,12:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0111,Demo Specialist 111,SP111,Surgical Oncology,"MBBS, MRCP",24,Mon-Fri,09:00,13:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0112,Demo Specialist 112,SP112,Trauma Surgery,"MBBS, Fellowship",3,Mon-Sat,10:00,14:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0113,Demo Specialist 113,SP113,Acute Care Surgery,"MBBS, MD",10,Tue-Sat,11:00,15:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0114,Demo Specialist 114,SP114,Transplant Surgery,"MBBS, MS",17,Mon-Wed-Fri,12:00,16:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0115,Demo Specialist 115,SP115,Pediatric Surgery,"MBBS, DNB",24,Tue-Thu-Sat,08:00,12:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0116,Demo Specialist 116,SP116,Vascular Surgery,"MBBS, DM",3,Mon-Fri,09:00,13:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0117,Demo Specialist 117,SP117,Thoracic Surgery Service,"MBBS, MCh",10,Mon-Sat,10:00,14:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0118,Demo Specialist 118,SP118,Dermatology,"MBBS, MRCP",17,Tue-Sat,11:00,15:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0119,Demo Specialist 119,SP119,Dermatologic Surgery,"MBBS, Fellowship",24,Mon-Wed-Fri,12:00,16:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0120,Demo Specialist 120,SP120,Cosmetic Dermatology,"MBBS, MD",3,Tue-Thu-Sat,08:00,12:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0121,Demo Specialist 121,SP121,Pediatric Dermatology,"MBBS, MS",10,Mon-Fri,09:00,13:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0122,Demo Specialist 122,SP122,Dermatopathology,"MBBS, DNB",17,Mon-Sat,10:00,14:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0123,Demo Specialist 123,SP123,Hair and Scalp Medicine,"MBBS, DM",24,Tue-Sat,11:00,15:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0124,Demo Specialist 124,SP124,Aesthetic Medicine,"MBBS, MCh",3,Mon-Wed-Fri,12:00,16:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0125,Demo Specialist 125,SP125,Allergy Dermatology,"MBBS, MRCP",10,Tue-Thu-Sat,08:00,12:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0126,Demo Specialist 126,SP126,Contact Dermatitis Service,"MBBS, Fellowship",17,Mon-Fri,09:00,13:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0127,Demo Specialist 127,SP127,Photodermatology,"MBBS, MD",24,Mon-Sat,10:00,14:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0128,Demo Specialist 128,SP128,Ophthalmology,"MBBS, MS",3,Tue-Sat,11:00,15:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0129,Demo Specialist 129,SP129,Cataract Surgery,"MBBS, DNB",10,Mon-Wed-Fri,12:00,16:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0130,Demo Specialist 130,SP130,Cornea Service,"MBBS, DM",17,Tue-Thu-Sat,08:00,12:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0131,Demo Specialist 131,SP131,Retina Service,"MBBS, MCh",24,Mon-Fri,09:00,13:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0132,Demo Specialist 132,SP132,Glaucoma Service,"MBBS, MRCP",3,Mon-Sat,10:00,14:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0133,Demo Specialist 133,SP133,Neuro-Ophthalmology,"MBBS, Fellowship",10,Tue-Sat,11:00,15:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0134,Demo Specialist 134,SP134,Pediatric Ophthalmology,"MBBS, MD",17,Mon-Wed-Fri,12:00,16:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0135,Demo Specialist 135,SP135,Oculoplastic Surgery,"MBBS, MS",24,Tue-Thu-Sat,08:00,12:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0136,Demo Specialist 136,SP136,Uveitis Service,"MBBS, DNB",3,Mon-Fri,09:00,13:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0137,Demo Specialist 137,SP137,Ophthalmic Oncology,"MBBS, DM",10,Mon-Sat,10:00,14:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0138,Demo Specialist 138,SP138,Refractive Surgery,"MBBS, MCh",17,Tue-Sat,11:00,15:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0139,Demo Specialist 139,SP139,Otolaryngology ENT,"MBBS, MRCP",24,Mon-Wed-Fri,12:00,16:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0140,Demo Specialist 140,SP140,Rhinology,"MBBS, Fellowship",3,Tue-Thu-Sat,08:00,12:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0141,Demo Specialist 141,SP141,Otology,"MBBS, MD",10,Mon-Fri,09:00,13:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0142,Demo Specialist 142,SP142,Neurotology,"MBBS, MS",17,Mon-Sat,10:00,14:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0143,Demo Specialist 143,SP143,Laryngology,"MBBS, DNB",24,Tue-Sat,11:00,15:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0144,Demo Specialist 144,SP144,Pediatric ENT,"MBBS, DM",3,Mon-Wed-Fri,12:00,16:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0145,Demo Specialist 145,SP145,Head and Neck Surgery,"MBBS, MCh",10,Tue-Thu-Sat,08:00,12:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0146,Demo Specialist 146,SP146,Facial Plastic Surgery,"MBBS, MRCP",17,Mon-Fri,09:00,13:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0147,Demo Specialist 147,SP147,Audiology,"MBBS, Fellowship",24,Mon-Sat,10:00,14:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0148,Demo Specialist 148,SP148,Vestibular Medicine,"MBBS, MD",3,Tue-Sat,11:00,15:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0149,Demo Specialist 149,SP149,Obstetrics,"MBBS, MS",10,Mon-Wed-Fri,12:00,16:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0150,Demo Specialist 150,SP150,Gynecology,"MBBS, DNB",17,Tue-Thu-Sat,08:00,12:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0151,Demo Specialist 151,SP151,Maternal-Fetal Medicine,"MBBS, DM",24,Mon-Fri,09:00,13:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0152,Demo Specialist 152,SP152,Gynecologic Oncology,"MBBS, MCh",3,Mon-Sat,10:00,14:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0153,Demo Specialist 153,SP153,Reproductive Medicine,"MBBS, MRCP",10,Tue-Sat,11:00,15:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0154,Demo Specialist 154,SP154,Infertility Medicine,"MBBS, Fellowship",17,Mon-Wed-Fri,12:00,16:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0155,Demo Specialist 155,SP155,Urogynecology,"MBBS, MD",24,Tue-Thu-Sat,08:00,12:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0156,Demo Specialist 156,SP156,Menopause Medicine,"MBBS, MS",3,Mon-Fri,09:00,13:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0157,Demo Specialist 157,SP157,Pediatric and Adolescent Gynecology,"MBBS, DNB",10,Mon-Sat,10:00,14:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0158,Demo Specialist 158,SP158,Minimally Invasive Gynecology,"MBBS, DM",17,Tue-Sat,11:00,15:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0159,Demo Specialist 159,SP159,High-Risk Pregnancy Care,"MBBS, MCh",24,Mon-Wed-Fri,12:00,16:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0160,Demo Specialist 160,SP160,Pediatrics,"MBBS, MRCP",3,Tue-Thu-Sat,08:00,12:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0161,Demo Specialist 161,SP161,Neonatology,"MBBS, Fellowship",10,Mon-Fri,09:00,13:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0162,Demo Specialist 162,SP162,Pediatric Critical Care,"MBBS, MD",17,Mon-Sat,10:00,14:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0163,Demo Specialist 163,SP163,Pediatric Emergency Medicine,"MBBS, MS",24,Tue-Sat,11:00,15:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0164,Demo Specialist 164,SP164,Pediatric Infectious Diseases,"MBBS, DNB",3,Mon-Wed-Fri,12:00,16:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0165,Demo Specialist 165,SP165,Pediatric Hematology,"MBBS, DM",10,Tue-Thu-Sat,08:00,12:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0166,Demo Specialist 166,SP166,Pediatric Oncology,"MBBS, MCh",17,Mon-Fri,09:00,13:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0167,Demo Specialist 167,SP167,Pediatric Surgery Service,"MBBS, MRCP",24,Mon-Sat,10:00,14:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0168,Demo Specialist 168,SP168,Pediatric Pulmonology Service,"MBBS, Fellowship",3,Tue-Sat,11:00,15:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0169,Demo Specialist 169,SP169,Pediatric Allergy Service,"MBBS, MD",10,Mon-Wed-Fri,12:00,16:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0170,Demo Specialist 170,SP170,Psychiatry,"MBBS, MS",17,Tue-Thu-Sat,08:00,12:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0171,Demo Specialist 171,SP171,Child and Adolescent Psychiatry,"MBBS, DNB",24,Mon-Fri,09:00,13:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0172,Demo Specialist 172,SP172,Geriatric Psychiatry,"MBBS, DM",3,Mon-Sat,10:00,14:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0173,Demo Specialist 173,SP173,Addiction Psychiatry,"MBBS, MCh",10,Tue-Sat,11:00,15:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0174,Demo Specialist 174,SP174,Consultation-Liaison Psychiatry,"MBBS, MRCP",17,Mon-Wed-Fri,12:00,16:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0175,Demo Specialist 175,SP175,Neuropsychiatry,"MBBS, Fellowship",24,Tue-Thu-Sat,08:00,12:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0176,Demo Specialist 176,SP176,Psychosomatic Medicine,"MBBS, MD",3,Mon-Fri,09:00,13:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0177,Demo Specialist 177,SP177,Community Psychiatry,"MBBS, MS",10,Mon-Sat,10:00,14:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0178,Demo Specialist 178,SP178,Forensic Psychiatry,"MBBS, DNB",17,Tue-Sat,11:00,15:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0179,Demo Specialist 179,SP179,Psychotherapy Services,"MBBS, DM",24,Mon-Wed-Fri,12:00,16:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0180,Demo Specialist 180,SP180,Hematology,"MBBS, MCh",3,Tue-Thu-Sat,08:00,12:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0181,Demo Specialist 181,SP181,Clinical Hematology,"MBBS, MRCP",10,Mon-Fri,09:00,13:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0182,Demo Specialist 182,SP182,Transfusion Medicine,"MBBS, Fellowship",17,Mon-Sat,10:00,14:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0183,Demo Specialist 183,SP183,Hematologic Oncology,"MBBS, MD",24,Tue-Sat,11:00,15:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0184,Demo Specialist 184,SP184,Bone Marrow Transplantation,"MBBS, MS",3,Mon-Wed-Fri,12:00,16:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0185,Demo Specialist 185,SP185,Pediatric Hematology Service,"MBBS, DNB",10,Tue-Thu-Sat,08:00,12:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0186,Demo Specialist 186,SP186,Coagulation Medicine,"MBBS, DM",17,Mon-Fri,09:00,13:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0187,Demo Specialist 187,SP187,Hemostasis and Thrombosis,"MBBS, MCh",24,Mon-Sat,10:00,14:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0188,Demo Specialist 188,SP188,Laboratory Hematology,"MBBS, MRCP",3,Tue-Sat,11:00,15:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0189,Demo Specialist 189,SP189,Cell Therapy,"MBBS, Fellowship",10,Mon-Wed-Fri,12:00,16:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0190,Demo Specialist 190,SP190,Medical Oncology,"MBBS, MD",17,Tue-Thu-Sat,08:00,12:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0191,Demo Specialist 191,SP191,Radiation Oncology,"MBBS, MS",24,Mon-Fri,09:00,13:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0192,Demo Specialist 192,SP192,Surgical Oncology Service,"MBBS, DNB",3,Mon-Sat,10:00,14:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0193,Demo Specialist 193,SP193,Breast Oncology,"MBBS, DM",10,Tue-Sat,11:00,15:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0194,Demo Specialist 194,SP194,Gastrointestinal Oncology,"MBBS, MCh",17,Mon-Wed-Fri,12:00,16:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0195,Demo Specialist 195,SP195,Genitourinary Oncology,"MBBS, MRCP",24,Tue-Thu-Sat,08:00,12:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0196,Demo Specialist 196,SP196,Gynecologic Oncology Service,"MBBS, Fellowship",3,Mon-Fri,09:00,13:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0197,Demo Specialist 197,SP197,Head and Neck Oncology,"MBBS, MD",10,Mon-Sat,10:00,14:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0198,Demo Specialist 198,SP198,Thoracic Oncology,"MBBS, MS",17,Tue-Sat,11:00,15:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0199,Demo Specialist 199,SP199,Neuro-Oncology Service,"MBBS, DNB",24,Mon-Wed-Fri,12:00,16:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0200,Demo Specialist 200,SP200,Pediatric Oncology Service,"MBBS, DM",3,Tue-Thu-Sat,08:00,12:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0201,Demo Specialist 201,SP001,General Medicine,"MBBS, MCh",10,Mon-Fri,09:00,13:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0202,Demo Specialist 202,SP002,Family Medicine,"MBBS, MRCP",17,Mon-Sat,10:00,14:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0203,Demo Specialist 203,SP003,Internal Medicine,"MBBS, Fellowship",24,Tue-Sat,11:00,15:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0204,Demo Specialist 204,SP004,Emergency Medicine,"MBBS, MD",3,Mon-Wed-Fri,12:00,16:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0205,Demo Specialist 205,SP005,Geriatric Medicine,"MBBS, MS",10,Tue-Thu-Sat,08:00,12:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0206,Demo Specialist 206,SP006,Preventive Medicine,"MBBS, DNB",17,Mon-Fri,09:00,13:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0207,Demo Specialist 207,SP007,Occupational Medicine,"MBBS, DM",24,Mon-Sat,10:00,14:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0208,Demo Specialist 208,SP008,Sports Medicine,"MBBS, MCh",3,Tue-Sat,11:00,15:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0209,Demo Specialist 209,SP009,Travel Medicine,"MBBS, MRCP",10,Mon-Wed-Fri,12:00,16:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0210,Demo Specialist 210,SP010,Adolescent Medicine,"MBBS, Fellowship",17,Tue-Thu-Sat,08:00,12:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0211,Demo Specialist 211,SP011,Cardiology,"MBBS, MD",24,Mon-Fri,09:00,13:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0212,Demo Specialist 212,SP012,Interventional Cardiology,"MBBS, MS",3,Mon-Sat,10:00,14:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0213,Demo Specialist 213,SP013,Electrophysiology,"MBBS, DNB",10,Tue-Sat,11:00,15:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0214,Demo Specialist 214,SP014,Heart Failure Medicine,"MBBS, DM",17,Mon-Wed-Fri,12:00,16:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0215,Demo Specialist 215,SP015,Preventive Cardiology,"MBBS, MCh",24,Tue-Thu-Sat,08:00,12:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0216,Demo Specialist 216,SP016,Cardiac Imaging,"MBBS, MRCP",3,Mon-Fri,09:00,13:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0217,Demo Specialist 217,SP017,Pediatric Cardiology,"MBBS, Fellowship",10,Mon-Sat,10:00,14:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0218,Demo Specialist 218,SP018,Cardiothoracic Surgery,"MBBS, MD",17,Tue-Sat,11:00,15:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0219,Demo Specialist 219,SP019,Vascular Medicine,"MBBS, MS",24,Mon-Wed-Fri,12:00,16:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0220,Demo Specialist 220,SP020,Hypertension Medicine,"MBBS, DNB",3,Tue-Thu-Sat,08:00,12:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0221,Demo Specialist 221,SP021,Pulmonology,"MBBS, DM",10,Mon-Fri,09:00,13:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0222,Demo Specialist 222,SP022,Interventional Pulmonology,"MBBS, MCh",17,Mon-Sat,10:00,14:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0223,Demo Specialist 223,SP023,Sleep Medicine,"MBBS, MRCP",24,Tue-Sat,11:00,15:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0224,Demo Specialist 224,SP024,Respiratory Medicine,"MBBS, Fellowship",3,Mon-Wed-Fri,12:00,16:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0225,Demo Specialist 225,SP025,Pediatric Pulmonology,"MBBS, MD",10,Tue-Thu-Sat,08:00,12:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0226,Demo Specialist 226,SP026,Critical Care Medicine,"MBBS, MS",17,Mon-Fri,09:00,13:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0227,Demo Specialist 227,SP027,Allergy and Immunology,"MBBS, DNB",24,Mon-Sat,10:00,14:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0228,Demo Specialist 228,SP028,Thoracic Surgery,"MBBS, DM",3,Tue-Sat,11:00,15:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0229,Demo Specialist 229,SP029,Pulmonary Rehabilitation,"MBBS, MCh",10,Mon-Wed-Fri,12:00,16:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0230,Demo Specialist 230,SP030,Lung Transplant Medicine,"MBBS, MRCP",17,Tue-Thu-Sat,08:00,12:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0231,Demo Specialist 231,SP031,Gastroenterology,"MBBS, Fellowship",24,Mon-Fri,09:00,13:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0232,Demo Specialist 232,SP032,Hepatology,"MBBS, MD",3,Mon-Sat,10:00,14:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0233,Demo Specialist 233,SP033,Interventional Gastroenterology,"MBBS, MS",10,Tue-Sat,11:00,15:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0234,Demo Specialist 234,SP034,Pancreatology,"MBBS, DNB",17,Mon-Wed-Fri,12:00,16:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0235,Demo Specialist 235,SP035,Inflammatory Bowel Disease,"MBBS, DM",24,Tue-Thu-Sat,08:00,12:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0236,Demo Specialist 236,SP036,Neurogastroenterology,"MBBS, MCh",3,Mon-Fri,09:00,13:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0237,Demo Specialist 237,SP037,Pediatric Gastroenterology,"MBBS, MRCP",10,Mon-Sat,10:00,14:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0238,Demo Specialist 238,SP038,Hepatobiliary Surgery,"MBBS, Fellowship",17,Tue-Sat,11:00,15:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0239,Demo Specialist 239,SP039,Colorectal Surgery,"MBBS, MD",24,Mon-Wed-Fri,12:00,16:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0240,Demo Specialist 240,SP040,Advanced Endoscopy,"MBBS, MS",3,Tue-Thu-Sat,08:00,12:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0241,Demo Specialist 241,SP041,Neurology,"MBBS, DNB",10,Mon-Fri,09:00,13:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0242,Demo Specialist 242,SP042,Stroke Medicine,"MBBS, DM",17,Mon-Sat,10:00,14:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0243,Demo Specialist 243,SP043,Epileptology,"MBBS, MCh",24,Tue-Sat,11:00,15:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0244,Demo Specialist 244,SP044,Movement Disorders,"MBBS, MRCP",3,Mon-Wed-Fri,12:00,16:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0245,Demo Specialist 245,SP045,Neuromuscular Medicine,"MBBS, Fellowship",10,Tue-Thu-Sat,08:00,12:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0246,Demo Specialist 246,SP046,Multiple Sclerosis Care,"MBBS, MD",17,Mon-Fri,09:00,13:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0247,Demo Specialist 247,SP047,Behavioral Neurology,"MBBS, MS",24,Mon-Sat,10:00,14:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0248,Demo Specialist 248,SP048,Neuroimmunology,"MBBS, DNB",3,Tue-Sat,11:00,15:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0249,Demo Specialist 249,SP049,Neurocritical Care,"MBBS, DM",10,Mon-Wed-Fri,12:00,16:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0250,Demo Specialist 250,SP050,Pediatric Neurology,"MBBS, MCh",17,Tue-Thu-Sat,08:00,12:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0251,Demo Specialist 251,SP051,Neurosurgery,"MBBS, MRCP",24,Mon-Fri,09:00,13:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0252,Demo Specialist 252,SP052,Spine Surgery,"MBBS, Fellowship",3,Mon-Sat,10:00,14:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0253,Demo Specialist 253,SP053,Functional Neurosurgery,"MBBS, MD",10,Tue-Sat,11:00,15:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0254,Demo Specialist 254,SP054,Neuro-Oncology,"MBBS, MS",17,Mon-Wed-Fri,12:00,16:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0255,Demo Specialist 255,SP055,Cerebrovascular Neurosurgery,"MBBS, DNB",24,Tue-Thu-Sat,08:00,12:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0256,Demo Specialist 256,SP056,Nephrology,"MBBS, DM",3,Mon-Fri,09:00,13:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0257,Demo Specialist 257,SP057,Interventional Nephrology,"MBBS, MCh",10,Mon-Sat,10:00,14:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0258,Demo Specialist 258,SP058,Dialysis Medicine,"MBBS, MRCP",17,Tue-Sat,11:00,15:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0259,Demo Specialist 259,SP059,Kidney Transplant Medicine,"MBBS, Fellowship",24,Mon-Wed-Fri,12:00,16:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0260,Demo Specialist 260,SP060,Pediatric Nephrology,"MBBS, MD",3,Tue-Thu-Sat,08:00,12:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0261,Demo Specialist 261,SP061,Urology,"MBBS, MS",10,Mon-Fri,09:00,13:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0262,Demo Specialist 262,SP062,Urologic Oncology,"MBBS, DNB",17,Mon-Sat,10:00,14:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0263,Demo Specialist 263,SP063,Endourology,"MBBS, DM",24,Tue-Sat,11:00,15:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0264,Demo Specialist 264,SP064,Female Urology,"MBBS, MCh",3,Mon-Wed-Fri,12:00,16:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0265,Demo Specialist 265,SP065,Andrology,"MBBS, MRCP",10,Tue-Thu-Sat,08:00,12:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0266,Demo Specialist 266,SP066,Reconstructive Urology,"MBBS, Fellowship",17,Mon-Fri,09:00,13:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0267,Demo Specialist 267,SP067,Pediatric Urology,"MBBS, MD",24,Mon-Sat,10:00,14:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0268,Demo Specialist 268,SP068,Renal Transplant Surgery,"MBBS, MS",3,Tue-Sat,11:00,15:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0269,Demo Specialist 269,SP069,Robotic Urology,"MBBS, DNB",10,Mon-Wed-Fri,12:00,16:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0270,Demo Specialist 270,SP070,Urodynamics,"MBBS, DM",17,Tue-Thu-Sat,08:00,12:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0271,Demo Specialist 271,SP071,Endocrinology,"MBBS, MCh",24,Mon-Fri,09:00,13:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0272,Demo Specialist 272,SP072,Diabetology,"MBBS, MRCP",3,Mon-Sat,10:00,14:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0273,Demo Specialist 273,SP073,Thyroid Medicine,"MBBS, Fellowship",10,Tue-Sat,11:00,15:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0274,Demo Specialist 274,SP074,Metabolic Bone Disease,"MBBS, MD",17,Mon-Wed-Fri,12:00,16:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0275,Demo Specialist 275,SP075,Reproductive Endocrinology,"MBBS, MS",24,Tue-Thu-Sat,08:00,12:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0276,Demo Specialist 276,SP076,Pediatric Endocrinology,"MBBS, DNB",3,Mon-Fri,09:00,13:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0277,Demo Specialist 277,SP077,Obesity Medicine,"MBBS, DM",10,Mon-Sat,10:00,14:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0278,Demo Specialist 278,SP078,Lipid Medicine,"MBBS, MCh",17,Tue-Sat,11:00,15:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0279,Demo Specialist 279,SP079,Adrenal Disorders,"MBBS, MRCP",24,Mon-Wed-Fri,12:00,16:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0280,Demo Specialist 280,SP080,Pituitary Disorders,"MBBS, Fellowship",3,Tue-Thu-Sat,08:00,12:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0281,Demo Specialist 281,SP081,Rheumatology,"MBBS, MD",10,Mon-Fri,09:00,13:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0282,Demo Specialist 282,SP082,Clinical Immunology,"MBBS, MS",17,Mon-Sat,10:00,14:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0283,Demo Specialist 283,SP083,Osteoporosis Medicine,"MBBS, DNB",24,Tue-Sat,11:00,15:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0284,Demo Specialist 284,SP084,Autoimmune Disease Medicine,"MBBS, DM",3,Mon-Wed-Fri,12:00,16:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0285,Demo Specialist 285,SP085,Arthritis Care,"MBBS, MCh",10,Tue-Thu-Sat,08:00,12:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0286,Demo Specialist 286,SP086,Pediatric Rheumatology,"MBBS, MRCP",17,Mon-Fri,09:00,13:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0287,Demo Specialist 287,SP087,Musculoskeletal Medicine,"MBBS, Fellowship",24,Mon-Sat,10:00,14:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0288,Demo Specialist 288,SP088,Pain Medicine,"MBBS, MD",3,Tue-Sat,11:00,15:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0289,Demo Specialist 289,SP089,Physical Medicine and Rehabilitation,"MBBS, MS",10,Mon-Wed-Fri,12:00,16:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0290,Demo Specialist 290,SP090,Rehabilitation Medicine,"MBBS, DNB",17,Tue-Thu-Sat,08:00,12:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0291,Demo Specialist 291,SP091,Orthopedics,"MBBS, DM",24,Mon-Fri,09:00,13:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0292,Demo Specialist 292,SP092,Joint Replacement Surgery,"MBBS, MCh",3,Mon-Sat,10:00,14:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0293,Demo Specialist 293,SP093,Sports Orthopedics,"MBBS, MRCP",10,Tue-Sat,11:00,15:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0294,Demo Specialist 294,SP094,Spine Orthopedics,"MBBS, Fellowship",17,Mon-Wed-Fri,12:00,16:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0295,Demo Specialist 295,SP095,Pediatric Orthopedics,"MBBS, MD",24,Tue-Thu-Sat,08:00,12:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0296,Demo Specialist 296,SP096,Hand Surgery,"MBBS, MS",3,Mon-Fri,09:00,13:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0297,Demo Specialist 297,SP097,Foot and Ankle Surgery,"MBBS, DNB",10,Mon-Sat,10:00,14:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0298,Demo Specialist 298,SP098,Shoulder Surgery,"MBBS, DM",17,Tue-Sat,11:00,15:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0299,Demo Specialist 299,SP099,Trauma Orthopedics,"MBBS, MCh",24,Mon-Wed-Fri,12:00,16:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0300,Demo Specialist 300,SP100,Orthopedic Oncology,"MBBS, MRCP",3,Tue-Thu-Sat,08:00,12:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0301,Demo Specialist 301,SP101,Arthroscopy,"MBBS, Fellowship",10,Mon-Fri,09:00,13:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0302,Demo Specialist 302,SP102,Musculoskeletal Oncology,"MBBS, MD",17,Mon-Sat,10:00,14:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0303,Demo Specialist 303,SP103,General Surgery,"MBBS, MS",24,Tue-Sat,11:00,15:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0304,Demo Specialist 304,SP104,Laparoscopic Surgery,"MBBS, DNB",3,Mon-Wed-Fri,12:00,16:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0305,Demo Specialist 305,SP105,Robotic Surgery,"MBBS, DM",10,Tue-Thu-Sat,08:00,12:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0306,Demo Specialist 306,SP106,Bariatric Surgery,"MBBS, MCh",17,Mon-Fri,09:00,13:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0307,Demo Specialist 307,SP107,Breast Surgery,"MBBS, MRCP",24,Mon-Sat,10:00,14:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0308,Demo Specialist 308,SP108,Endocrine Surgery,"MBBS, Fellowship",3,Tue-Sat,11:00,15:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0309,Demo Specialist 309,SP109,Hepatobiliary Surgery Service,"MBBS, MD",10,Mon-Wed-Fri,12:00,16:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0310,Demo Specialist 310,SP110,Colorectal Surgery Service,"MBBS, MS",17,Tue-Thu-Sat,08:00,12:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0311,Demo Specialist 311,SP111,Surgical Oncology,"MBBS, DNB",24,Mon-Fri,09:00,13:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0312,Demo Specialist 312,SP112,Trauma Surgery,"MBBS, DM",3,Mon-Sat,10:00,14:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0313,Demo Specialist 313,SP113,Acute Care Surgery,"MBBS, MCh",10,Tue-Sat,11:00,15:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0314,Demo Specialist 314,SP114,Transplant Surgery,"MBBS, MRCP",17,Mon-Wed-Fri,12:00,16:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0315,Demo Specialist 315,SP115,Pediatric Surgery,"MBBS, Fellowship",24,Tue-Thu-Sat,08:00,12:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0316,Demo Specialist 316,SP116,Vascular Surgery,"MBBS, MD",3,Mon-Fri,09:00,13:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0317,Demo Specialist 317,SP117,Thoracic Surgery Service,"MBBS, MS",10,Mon-Sat,10:00,14:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0318,Demo Specialist 318,SP118,Dermatology,"MBBS, DNB",17,Tue-Sat,11:00,15:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0319,Demo Specialist 319,SP119,Dermatologic Surgery,"MBBS, DM",24,Mon-Wed-Fri,12:00,16:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0320,Demo Specialist 320,SP120,Cosmetic Dermatology,"MBBS, MCh",3,Tue-Thu-Sat,08:00,12:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0321,Demo Specialist 321,SP121,Pediatric Dermatology,"MBBS, MRCP",10,Mon-Fri,09:00,13:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0322,Demo Specialist 322,SP122,Dermatopathology,"MBBS, Fellowship",17,Mon-Sat,10:00,14:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0323,Demo Specialist 323,SP123,Hair and Scalp Medicine,"MBBS, MD",24,Tue-Sat,11:00,15:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0324,Demo Specialist 324,SP124,Aesthetic Medicine,"MBBS, MS",3,Mon-Wed-Fri,12:00,16:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0325,Demo Specialist 325,SP125,Allergy Dermatology,"MBBS, DNB",10,Tue-Thu-Sat,08:00,12:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0326,Demo Specialist 326,SP126,Contact Dermatitis Service,"MBBS, DM",17,Mon-Fri,09:00,13:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0327,Demo Specialist 327,SP127,Photodermatology,"MBBS, MCh",24,Mon-Sat,10:00,14:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0328,Demo Specialist 328,SP128,Ophthalmology,"MBBS, MRCP",3,Tue-Sat,11:00,15:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0329,Demo Specialist 329,SP129,Cataract Surgery,"MBBS, Fellowship",10,Mon-Wed-Fri,12:00,16:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0330,Demo Specialist 330,SP130,Cornea Service,"MBBS, MD",17,Tue-Thu-Sat,08:00,12:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0331,Demo Specialist 331,SP131,Retina Service,"MBBS, MS",24,Mon-Fri,09:00,13:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0332,Demo Specialist 332,SP132,Glaucoma Service,"MBBS, DNB",3,Mon-Sat,10:00,14:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0333,Demo Specialist 333,SP133,Neuro-Ophthalmology,"MBBS, DM",10,Tue-Sat,11:00,15:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0334,Demo Specialist 334,SP134,Pediatric Ophthalmology,"MBBS, MCh",17,Mon-Wed-Fri,12:00,16:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0335,Demo Specialist 335,SP135,Oculoplastic Surgery,"MBBS, MRCP",24,Tue-Thu-Sat,08:00,12:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0336,Demo Specialist 336,SP136,Uveitis Service,"MBBS, Fellowship",3,Mon-Fri,09:00,13:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0337,Demo Specialist 337,SP137,Ophthalmic Oncology,"MBBS, MD",10,Mon-Sat,10:00,14:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0338,Demo Specialist 338,SP138,Refractive Surgery,"MBBS, MS",17,Tue-Sat,11:00,15:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0339,Demo Specialist 339,SP139,Otolaryngology ENT,"MBBS, DNB",24,Mon-Wed-Fri,12:00,16:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0340,Demo Specialist 340,SP140,Rhinology,"MBBS, DM",3,Tue-Thu-Sat,08:00,12:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0341,Demo Specialist 341,SP141,Otology,"MBBS, MCh",10,Mon-Fri,09:00,13:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0342,Demo Specialist 342,SP142,Neurotology,"MBBS, MRCP",17,Mon-Sat,10:00,14:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0343,Demo Specialist 343,SP143,Laryngology,"MBBS, Fellowship",24,Tue-Sat,11:00,15:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0344,Demo Specialist 344,SP144,Pediatric ENT,"MBBS, MD",3,Mon-Wed-Fri,12:00,16:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0345,Demo Specialist 345,SP145,Head and Neck Surgery,"MBBS, MS",10,Tue-Thu-Sat,08:00,12:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0346,Demo Specialist 346,SP146,Facial Plastic Surgery,"MBBS, DNB",17,Mon-Fri,09:00,13:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0347,Demo Specialist 347,SP147,Audiology,"MBBS, DM",24,Mon-Sat,10:00,14:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0348,Demo Specialist 348,SP148,Vestibular Medicine,"MBBS, MCh",3,Tue-Sat,11:00,15:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0349,Demo Specialist 349,SP149,Obstetrics,"MBBS, MRCP",10,Mon-Wed-Fri,12:00,16:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0350,Demo Specialist 350,SP150,Gynecology,"MBBS, Fellowship",17,Tue-Thu-Sat,08:00,12:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0351,Demo Specialist 351,SP151,Maternal-Fetal Medicine,"MBBS, MD",24,Mon-Fri,09:00,13:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0352,Demo Specialist 352,SP152,Gynecologic Oncology,"MBBS, MS",3,Mon-Sat,10:00,14:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0353,Demo Specialist 353,SP153,Reproductive Medicine,"MBBS, DNB",10,Tue-Sat,11:00,15:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0354,Demo Specialist 354,SP154,Infertility Medicine,"MBBS, DM",17,Mon-Wed-Fri,12:00,16:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0355,Demo Specialist 355,SP155,Urogynecology,"MBBS, MCh",24,Tue-Thu-Sat,08:00,12:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0356,Demo Specialist 356,SP156,Menopause Medicine,"MBBS, MRCP",3,Mon-Fri,09:00,13:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0357,Demo Specialist 357,SP157,Pediatric and Adolescent Gynecology,"MBBS, Fellowship",10,Mon-Sat,10:00,14:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0358,Demo Specialist 358,SP158,Minimally Invasive Gynecology,"MBBS, MD",17,Tue-Sat,11:00,15:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0359,Demo Specialist 359,SP159,High-Risk Pregnancy Care,"MBBS, MS",24,Mon-Wed-Fri,12:00,16:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0360,Demo Specialist 360,SP160,Pediatrics,"MBBS, DNB",3,Tue-Thu-Sat,08:00,12:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0361,Demo Specialist 361,SP161,Neonatology,"MBBS, DM",10,Mon-Fri,09:00,13:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0362,Demo Specialist 362,SP162,Pediatric Critical Care,"MBBS, MCh",17,Mon-Sat,10:00,14:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0363,Demo Specialist 363,SP163,Pediatric Emergency Medicine,"MBBS, MRCP",24,Tue-Sat,11:00,15:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0364,Demo Specialist 364,SP164,Pediatric Infectious Diseases,"MBBS, Fellowship",3,Mon-Wed-Fri,12:00,16:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0365,Demo Specialist 365,SP165,Pediatric Hematology,"MBBS, MD",10,Tue-Thu-Sat,08:00,12:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0366,Demo Specialist 366,SP166,Pediatric Oncology,"MBBS, MS",17,Mon-Fri,09:00,13:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0367,Demo Specialist 367,SP167,Pediatric Surgery Service,"MBBS, DNB",24,Mon-Sat,10:00,14:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0368,Demo Specialist 368,SP168,Pediatric Pulmonology Service,"MBBS, DM",3,Tue-Sat,11:00,15:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0369,Demo Specialist 369,SP169,Pediatric Allergy Service,"MBBS, MCh",10,Mon-Wed-Fri,12:00,16:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0370,Demo Specialist 370,SP170,Psychiatry,"MBBS, MRCP",17,Tue-Thu-Sat,08:00,12:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0371,Demo Specialist 371,SP171,Child and Adolescent Psychiatry,"MBBS, Fellowship",24,Mon-Fri,09:00,13:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0372,Demo Specialist 372,SP172,Geriatric Psychiatry,"MBBS, MD",3,Mon-Sat,10:00,14:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0373,Demo Specialist 373,SP173,Addiction Psychiatry,"MBBS, MS",10,Tue-Sat,11:00,15:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0374,Demo Specialist 374,SP174,Consultation-Liaison Psychiatry,"MBBS, DNB",17,Mon-Wed-Fri,12:00,16:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0375,Demo Specialist 375,SP175,Neuropsychiatry,"MBBS, DM",24,Tue-Thu-Sat,08:00,12:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0376,Demo Specialist 376,SP176,Psychosomatic Medicine,"MBBS, MCh",3,Mon-Fri,09:00,13:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0377,Demo Specialist 377,SP177,Community Psychiatry,"MBBS, MRCP",10,Mon-Sat,10:00,14:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0378,Demo Specialist 378,SP178,Forensic Psychiatry,"MBBS, Fellowship",17,Tue-Sat,11:00,15:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0379,Demo Specialist 379,SP179,Psychotherapy Services,"MBBS, MD",24,Mon-Wed-Fri,12:00,16:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0380,Demo Specialist 380,SP180,Hematology,"MBBS, MS",3,Tue-Thu-Sat,08:00,12:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0381,Demo Specialist 381,SP181,Clinical Hematology,"MBBS, DNB",10,Mon-Fri,09:00,13:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0382,Demo Specialist 382,SP182,Transfusion Medicine,"MBBS, DM",17,Mon-Sat,10:00,14:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0383,Demo Specialist 383,SP183,Hematologic Oncology,"MBBS, MCh",24,Tue-Sat,11:00,15:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0384,Demo Specialist 384,SP184,Bone Marrow Transplantation,"MBBS, MRCP",3,Mon-Wed-Fri,12:00,16:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0385,Demo Specialist 385,SP185,Pediatric Hematology Service,"MBBS, Fellowship",10,Tue-Thu-Sat,08:00,12:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0386,Demo Specialist 386,SP186,Coagulation Medicine,"MBBS, MD",17,Mon-Fri,09:00,13:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0387,Demo Specialist 387,SP187,Hemostasis and Thrombosis,"MBBS, MS",24,Mon-Sat,10:00,14:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0388,Demo Specialist 388,SP188,Laboratory Hematology,"MBBS, DNB",3,Tue-Sat,11:00,15:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0389,Demo Specialist 389,SP189,Cell Therapy,"MBBS, DM",10,Mon-Wed-Fri,12:00,16:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0390,Demo Specialist 390,SP190,Medical Oncology,"MBBS, MCh",17,Tue-Thu-Sat,08:00,12:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0391,Demo Specialist 391,SP191,Radiation Oncology,"MBBS, MRCP",24,Mon-Fri,09:00,13:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0392,Demo Specialist 392,SP192,Surgical Oncology Service,"MBBS, Fellowship",3,Mon-Sat,10:00,14:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0393,Demo Specialist 393,SP193,Breast Oncology,"MBBS, MD",10,Tue-Sat,11:00,15:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0394,Demo Specialist 394,SP194,Gastrointestinal Oncology,"MBBS, MS",17,Mon-Wed-Fri,12:00,16:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0395,Demo Specialist 395,SP195,Genitourinary Oncology,"MBBS, DNB",24,Tue-Thu-Sat,08:00,12:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0396,Demo Specialist 396,SP196,Gynecologic Oncology Service,"MBBS, DM",3,Mon-Fri,09:00,13:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0397,Demo Specialist 397,SP197,Head and Neck Oncology,"MBBS, MCh",10,Mon-Sat,10:00,14:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0398,Demo Specialist 398,SP198,Thoracic Oncology,"MBBS, MRCP",17,Tue-Sat,11:00,15:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0399,Demo Specialist 399,SP199,Neuro-Oncology Service,"MBBS, Fellowship",24,Mon-Wed-Fri,12:00,16:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0400,Demo Specialist 400,SP200,Pediatric Oncology Service,"MBBS, MD",3,Tue-Thu-Sat,08:00,12:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0401,Demo Specialist 401,SP001,General Medicine,"MBBS, MS",10,Mon-Fri,09:00,13:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0402,Demo Specialist 402,SP002,Family Medicine,"MBBS, DNB",17,Mon-Sat,10:00,14:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0403,Demo Specialist 403,SP003,Internal Medicine,"MBBS, DM",24,Tue-Sat,11:00,15:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0404,Demo Specialist 404,SP004,Emergency Medicine,"MBBS, MCh",3,Mon-Wed-Fri,12:00,16:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0405,Demo Specialist 405,SP005,Geriatric Medicine,"MBBS, MRCP",10,Tue-Thu-Sat,08:00,12:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0406,Demo Specialist 406,SP006,Preventive Medicine,"MBBS, Fellowship",17,Mon-Fri,09:00,13:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0407,Demo Specialist 407,SP007,Occupational Medicine,"MBBS, MD",24,Mon-Sat,10:00,14:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0408,Demo Specialist 408,SP008,Sports Medicine,"MBBS, MS",3,Tue-Sat,11:00,15:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0409,Demo Specialist 409,SP009,Travel Medicine,"MBBS, DNB",10,Mon-Wed-Fri,12:00,16:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0410,Demo Specialist 410,SP010,Adolescent Medicine,"MBBS, DM",17,Tue-Thu-Sat,08:00,12:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0411,Demo Specialist 411,SP011,Cardiology,"MBBS, MCh",24,Mon-Fri,09:00,13:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0412,Demo Specialist 412,SP012,Interventional Cardiology,"MBBS, MRCP",3,Mon-Sat,10:00,14:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0413,Demo Specialist 413,SP013,Electrophysiology,"MBBS, Fellowship",10,Tue-Sat,11:00,15:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0414,Demo Specialist 414,SP014,Heart Failure Medicine,"MBBS, MD",17,Mon-Wed-Fri,12:00,16:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0415,Demo Specialist 415,SP015,Preventive Cardiology,"MBBS, MS",24,Tue-Thu-Sat,08:00,12:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0416,Demo Specialist 416,SP016,Cardiac Imaging,"MBBS, DNB",3,Mon-Fri,09:00,13:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0417,Demo Specialist 417,SP017,Pediatric Cardiology,"MBBS, DM",10,Mon-Sat,10:00,14:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0418,Demo Specialist 418,SP018,Cardiothoracic Surgery,"MBBS, MCh",17,Tue-Sat,11:00,15:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0419,Demo Specialist 419,SP019,Vascular Medicine,"MBBS, MRCP",24,Mon-Wed-Fri,12:00,16:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0420,Demo Specialist 420,SP020,Hypertension Medicine,"MBBS, Fellowship",3,Tue-Thu-Sat,08:00,12:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0421,Demo Specialist 421,SP021,Pulmonology,"MBBS, MD",10,Mon-Fri,09:00,13:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0422,Demo Specialist 422,SP022,Interventional Pulmonology,"MBBS, MS",17,Mon-Sat,10:00,14:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0423,Demo Specialist 423,SP023,Sleep Medicine,"MBBS, DNB",24,Tue-Sat,11:00,15:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0424,Demo Specialist 424,SP024,Respiratory Medicine,"MBBS, DM",3,Mon-Wed-Fri,12:00,16:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0425,Demo Specialist 425,SP025,Pediatric Pulmonology,"MBBS, MCh",10,Tue-Thu-Sat,08:00,12:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0426,Demo Specialist 426,SP026,Critical Care Medicine,"MBBS, MRCP",17,Mon-Fri,09:00,13:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0427,Demo Specialist 427,SP027,Allergy and Immunology,"MBBS, Fellowship",24,Mon-Sat,10:00,14:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0428,Demo Specialist 428,SP028,Thoracic Surgery,"MBBS, MD",3,Tue-Sat,11:00,15:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0429,Demo Specialist 429,SP029,Pulmonary Rehabilitation,"MBBS, MS",10,Mon-Wed-Fri,12:00,16:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0430,Demo Specialist 430,SP030,Lung Transplant Medicine,"MBBS, DNB",17,Tue-Thu-Sat,08:00,12:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0431,Demo Specialist 431,SP031,Gastroenterology,"MBBS, DM",24,Mon-Fri,09:00,13:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0432,Demo Specialist 432,SP032,Hepatology,"MBBS, MCh",3,Mon-Sat,10:00,14:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0433,Demo Specialist 433,SP033,Interventional Gastroenterology,"MBBS, MRCP",10,Tue-Sat,11:00,15:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0434,Demo Specialist 434,SP034,Pancreatology,"MBBS, Fellowship",17,Mon-Wed-Fri,12:00,16:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0435,Demo Specialist 435,SP035,Inflammatory Bowel Disease,"MBBS, MD",24,Tue-Thu-Sat,08:00,12:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0436,Demo Specialist 436,SP036,Neurogastroenterology,"MBBS, MS",3,Mon-Fri,09:00,13:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0437,Demo Specialist 437,SP037,Pediatric Gastroenterology,"MBBS, DNB",10,Mon-Sat,10:00,14:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0438,Demo Specialist 438,SP038,Hepatobiliary Surgery,"MBBS, DM",17,Tue-Sat,11:00,15:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0439,Demo Specialist 439,SP039,Colorectal Surgery,"MBBS, MCh",24,Mon-Wed-Fri,12:00,16:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0440,Demo Specialist 440,SP040,Advanced Endoscopy,"MBBS, MRCP",3,Tue-Thu-Sat,08:00,12:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0441,Demo Specialist 441,SP041,Neurology,"MBBS, Fellowship",10,Mon-Fri,09:00,13:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0442,Demo Specialist 442,SP042,Stroke Medicine,"MBBS, MD",17,Mon-Sat,10:00,14:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0443,Demo Specialist 443,SP043,Epileptology,"MBBS, MS",24,Tue-Sat,11:00,15:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0444,Demo Specialist 444,SP044,Movement Disorders,"MBBS, DNB",3,Mon-Wed-Fri,12:00,16:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0445,Demo Specialist 445,SP045,Neuromuscular Medicine,"MBBS, DM",10,Tue-Thu-Sat,08:00,12:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0446,Demo Specialist 446,SP046,Multiple Sclerosis Care,"MBBS, MCh",17,Mon-Fri,09:00,13:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0447,Demo Specialist 447,SP047,Behavioral Neurology,"MBBS, MRCP",24,Mon-Sat,10:00,14:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0448,Demo Specialist 448,SP048,Neuroimmunology,"MBBS, Fellowship",3,Tue-Sat,11:00,15:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0449,Demo Specialist 449,SP049,Neurocritical Care,"MBBS, MD",10,Mon-Wed-Fri,12:00,16:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0450,Demo Specialist 450,SP050,Pediatric Neurology,"MBBS, MS",17,Tue-Thu-Sat,08:00,12:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0451,Demo Specialist 451,SP051,Neurosurgery,"MBBS, DNB",24,Mon-Fri,09:00,13:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0452,Demo Specialist 452,SP052,Spine Surgery,"MBBS, DM",3,Mon-Sat,10:00,14:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0453,Demo Specialist 453,SP053,Functional Neurosurgery,"MBBS, MCh",10,Tue-Sat,11:00,15:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0454,Demo Specialist 454,SP054,Neuro-Oncology,"MBBS, MRCP",17,Mon-Wed-Fri,12:00,16:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0455,Demo Specialist 455,SP055,Cerebrovascular Neurosurgery,"MBBS, Fellowship",24,Tue-Thu-Sat,08:00,12:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0456,Demo Specialist 456,SP056,Nephrology,"MBBS, MD",3,Mon-Fri,09:00,13:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0457,Demo Specialist 457,SP057,Interventional Nephrology,"MBBS, MS",10,Mon-Sat,10:00,14:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0458,Demo Specialist 458,SP058,Dialysis Medicine,"MBBS, DNB",17,Tue-Sat,11:00,15:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0459,Demo Specialist 459,SP059,Kidney Transplant Medicine,"MBBS, DM",24,Mon-Wed-Fri,12:00,16:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0460,Demo Specialist 460,SP060,Pediatric Nephrology,"MBBS, MCh",3,Tue-Thu-Sat,08:00,12:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0461,Demo Specialist 461,SP061,Urology,"MBBS, MRCP",10,Mon-Fri,09:00,13:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0462,Demo Specialist 462,SP062,Urologic Oncology,"MBBS, Fellowship",17,Mon-Sat,10:00,14:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0463,Demo Specialist 463,SP063,Endourology,"MBBS, MD",24,Tue-Sat,11:00,15:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0464,Demo Specialist 464,SP064,Female Urology,"MBBS, MS",3,Mon-Wed-Fri,12:00,16:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0465,Demo Specialist 465,SP065,Andrology,"MBBS, DNB",10,Tue-Thu-Sat,08:00,12:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0466,Demo Specialist 466,SP066,Reconstructive Urology,"MBBS, DM",17,Mon-Fri,09:00,13:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0467,Demo Specialist 467,SP067,Pediatric Urology,"MBBS, MCh",24,Mon-Sat,10:00,14:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0468,Demo Specialist 468,SP068,Renal Transplant Surgery,"MBBS, MRCP",3,Tue-Sat,11:00,15:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0469,Demo Specialist 469,SP069,Robotic Urology,"MBBS, Fellowship",10,Mon-Wed-Fri,12:00,16:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0470,Demo Specialist 470,SP070,Urodynamics,"MBBS, MD",17,Tue-Thu-Sat,08:00,12:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0471,Demo Specialist 471,SP071,Endocrinology,"MBBS, MS",24,Mon-Fri,09:00,13:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0472,Demo Specialist 472,SP072,Diabetology,"MBBS, DNB",3,Mon-Sat,10:00,14:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0473,Demo Specialist 473,SP073,Thyroid Medicine,"MBBS, DM",10,Tue-Sat,11:00,15:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0474,Demo Specialist 474,SP074,Metabolic Bone Disease,"MBBS, MCh",17,Mon-Wed-Fri,12:00,16:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0475,Demo Specialist 475,SP075,Reproductive Endocrinology,"MBBS, MRCP",24,Tue-Thu-Sat,08:00,12:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0476,Demo Specialist 476,SP076,Pediatric Endocrinology,"MBBS, Fellowship",3,Mon-Fri,09:00,13:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0477,Demo Specialist 477,SP077,Obesity Medicine,"MBBS, MD",10,Mon-Sat,10:00,14:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0478,Demo Specialist 478,SP078,Lipid Medicine,"MBBS, MS",17,Tue-Sat,11:00,15:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0479,Demo Specialist 479,SP079,Adrenal Disorders,"MBBS, DNB",24,Mon-Wed-Fri,12:00,16:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0480,Demo Specialist 480,SP080,Pituitary Disorders,"MBBS, DM",3,Tue-Thu-Sat,08:00,12:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0481,Demo Specialist 481,SP081,Rheumatology,"MBBS, MCh",10,Mon-Fri,09:00,13:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0482,Demo Specialist 482,SP082,Clinical Immunology,"MBBS, MRCP",17,Mon-Sat,10:00,14:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0483,Demo Specialist 483,SP083,Osteoporosis Medicine,"MBBS, Fellowship",24,Tue-Sat,11:00,15:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0484,Demo Specialist 484,SP084,Autoimmune Disease Medicine,"MBBS, MD",3,Mon-Wed-Fri,12:00,16:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0485,Demo Specialist 485,SP085,Arthritis Care,"MBBS, MS",10,Tue-Thu-Sat,08:00,12:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0486,Demo Specialist 486,SP086,Pediatric Rheumatology,"MBBS, DNB",17,Mon-Fri,09:00,13:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0487,Demo Specialist 487,SP087,Musculoskeletal Medicine,"MBBS, DM",24,Mon-Sat,10:00,14:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0488,Demo Specialist 488,SP088,Pain Medicine,"MBBS, MCh",3,Tue-Sat,11:00,15:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0489,Demo Specialist 489,SP089,Physical Medicine and Rehabilitation,"MBBS, MRCP",10,Mon-Wed-Fri,12:00,16:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0490,Demo Specialist 490,SP090,Rehabilitation Medicine,"MBBS, Fellowship",17,Tue-Thu-Sat,08:00,12:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0491,Demo Specialist 491,SP091,Orthopedics,"MBBS, MD",24,Mon-Fri,09:00,13:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0492,Demo Specialist 492,SP092,Joint Replacement Surgery,"MBBS, MS",3,Mon-Sat,10:00,14:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0493,Demo Specialist 493,SP093,Sports Orthopedics,"MBBS, DNB",10,Tue-Sat,11:00,15:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0494,Demo Specialist 494,SP094,Spine Orthopedics,"MBBS, DM",17,Mon-Wed-Fri,12:00,16:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0495,Demo Specialist 495,SP095,Pediatric Orthopedics,"MBBS, MCh",24,Tue-Thu-Sat,08:00,12:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0496,Demo Specialist 496,SP096,Hand Surgery,"MBBS, MRCP",3,Mon-Fri,09:00,13:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0497,Demo Specialist 497,SP097,Foot and Ankle Surgery,"MBBS, Fellowship",10,Mon-Sat,10:00,14:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0498,Demo Specialist 498,SP098,Shoulder Surgery,"MBBS, MD",17,Tue-Sat,11:00,15:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0499,Demo Specialist 499,SP099,Trauma Orthopedics,"MBBS, MS",24,Mon-Wed-Fri,12:00,16:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO
+DR0500,Demo Specialist 500,SP100,Orthopedic Oncology,"MBBS, DNB",3,Tue-Thu-Sat,08:00,12:00,Demo Teaching Hospital,Active,SYNTHETIC / DEMO

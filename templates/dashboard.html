@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Healthcare Analytics Dashboard</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f4f7fb;
+            color: #1f2937;
+        }
+
+        .header {
+            background: #0f4c81;
+            color: white;
+            padding: 24px 35px;
+        }
+
+        .header h1 {
+            margin: 0 0 6px;
+        }
+
+        .header p {
+            margin: 0;
+            opacity: 0.9;
+        }
+
+        .container {
+            max-width: 1400px;
+            margin: 30px auto;
+            padding: 0 20px;
+        }
+
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+            gap: 18px;
+            margin-bottom: 25px;
+        }
+
+        .card {
+            background: white;
+            border-radius: 14px;
+            padding: 22px;
+            box-shadow: 0 4px 14px rgba(0,0,0,0.07);
+        }
+
+        .kpi-title {
+            color: #6b7280;
+            font-size: 14px;
+            margin-bottom: 10px;
+        }
+
+        .kpi-value {
+            font-size: 30px;
+            font-weight: bold;
+            color: #0f4c81;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(420px, 1fr));
+            gap: 22px;
+            margin-bottom: 25px;
+        }
+
+        .section {
+            background: white;
+            border-radius: 14px;
+            padding: 22px;
+            box-shadow: 0 4px 14px rgba(0,0,0,0.07);
+        }
+
+        .section h2 {
+            margin-top: 0;
+            color: #0f4c81;
+            font-size: 20px;
+        }
+
+        .bar-row {
+            margin: 16px 0;
+        }
+
+        .bar-label {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 6px;
+            font-size: 14px;
+        }
+
+        .bar {
+            height: 12px;
+            background: #e5e7eb;
+            border-radius: 10px;
+            overflow: hidden;
+        }
+
+        .bar-fill {
+            height: 100%;
+            background: #0f4c81;
+            border-radius: 10px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        th, td {
+            padding: 12px 10px;
+            border-bottom: 1px solid #e5e7eb;
+            text-align: left;
+        }
+
+        th {
+            background: #f8fafc;
+            color: #374151;
+        }
+
+        .metric {
+            font-weight: bold;
+        }
+
+        .model-table td,
+        .model-table th {
+            text-align: center;
+        }
+
+        .footer {
+            text-align: center;
+            color: #6b7280;
+            padding: 30px;
+        }
+
+        .nav {
+            margin-top: 12px;
+        }
+
+        .nav a {
+            color: white;
+            text-decoration: none;
+            margin-right: 20px;
+        }
+
+        @media (max-width: 600px) {
+            .grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="header">
+    <h1>Healthcare Analytics Dashboard</h1>
+    <p>AI Disease Prediction & Hospital Appointment Analytics</p>
+
+    <div class="nav">
+        <a href="/">Home</a>
+        <a href="/admin">Admin Dashboard</a>
+        <a href="/doctors">Doctors</a>
+    </div>
+</div>
+
+<div class="container">
+
+    <div class="cards">
+
+        <div class="card">
+            <div class="kpi-title">Total Appointments</div>
+            <div class="kpi-value">{{ total_appointments }}</div>
+        </div>
+
+        <div class="card">
+            <div class="kpi-title">Active Bookings</div>
+            <div class="kpi-value">{{ booked }}</div>
+        </div>
+
+        <div class="card">
+            <div class="kpi-title">Completed</div>
+            <div class="kpi-value">{{ completed }}</div>
+        </div>
+
+        <div class="card">
+            <div class="kpi-title">Cancelled</div>
+            <div class="kpi-value">{{ cancelled }}</div>
+        </div>
+
+        <div class="card">
+            <div class="kpi-title">Rescheduled</div>
+            <div class="kpi-value">{{ rescheduled }}</div>
+        </div>
+
+        <div class="card">
+            <div class="kpi-title">Doctors</div>
+            <div class="kpi-value">{{ total_doctors }}</div>
+        </div>
+
+        <div class="card">
+            <div class="kpi-title">Predicted Diseases</div>
+            <div class="kpi-value">{{ total_diseases }}</div>
+        </div>
+
+        <div class="card">
+            <div class="kpi-title">Symptoms</div>
+            <div class="kpi-value">{{ total_symptoms }}</div>
+        </div>
+
+    </div>
+
+
+    <div class="grid">
+
+        <div class="section">
+            <h2>Department Demand</h2>
+
+            {% if by_department %}
+                {% set max_department = by_department[0].count %}
+
+                {% for item in by_department %}
+                <div class="bar-row">
+
+                    <div class="bar-label">
+                        <span>{{ item.department }}</span>
+                        <strong>{{ item.count }}</strong>
+                    </div>
+
+                    <div class="bar">
+                        <div
+                            class="bar-fill"
+                            style="width: {{ (item.count / max_department * 100) | round(1) }}%;"
+                        ></div>
+                    </div>
+
+                </div>
+                {% endfor %}
+            {% else %}
+                <p>No appointment data available.</p>
+            {% endif %}
+        </div>
+
+
+        <div class="section">
+            <h2>Appointment Status</h2>
+
+            {% if by_status %}
+                {% set max_status = by_status[0].count %}
+
+                {% for item in by_status %}
+                <div class="bar-row">
+
+                    <div class="bar-label">
+                        <span>{{ item.status }}</span>
+                        <strong>{{ item.count }}</strong>
+                    </div>
+
+                    <div class="bar">
+                        <div
+                            class="bar-fill"
+                            style="width: {{ (item.count / max_status * 100) | round(1) }}%;"
+                        ></div>
+                    </div>
+
+                </div>
+                {% endfor %}
+            {% else %}
+                <p>No appointment status data available.</p>
+            {% endif %}
+        </div>
+
+    </div>
+
+
+    <div class="grid">
+
+        <div class="section">
+            <h2>Appointment Trend</h2>
+
+            {% if by_day %}
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Date</th>
+                        <th>Appointments</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    {% for item in by_day %}
+                    <tr>
+                        <td>{{ item.appointment_date }}</td>
+                        <td class="metric">{{ item.count }}</td>
+                    </tr>
+                    {% endfor %}
+                </tbody>
+            </table>
+
+            {% else %}
+                <p>No appointment trend data available.</p>
+            {% endif %}
+        </div>
+
+
+        <div class="section">
+            <h2>Doctor Workload</h2>
+
+            {% if doctor_workload %}
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Doctor</th>
+                        <th>Department</th>
+                        <th>Appointments</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    {% for item in doctor_workload %}
+                    <tr>
+                        <td>{{ item.doctor_name }}</td>
+                        <td>{{ item.department }}</td>
+                        <td class="metric">{{ item.count }}</td>
+                    </tr>
+                    {% endfor %}
+                </tbody>
+            </table>
+
+            {% else %}
+                <p>No doctor workload data available.</p>
+            {% endif %}
+        </div>
+
+    </div>
+
+
+    <div class="section">
+
+        <h2>Machine Learning Model Evaluation</h2>
+
+        <p>
+            Experimental evaluation using the current synthetic training dataset.
+            These values are not clinical validation results.
+        </p>
+
+        <table class="model-table">
+
+            <thead>
+                <tr>
+                    <th>Model</th>
+                    <th>Accuracy (%)</th>
+                    <th>Weighted F1 (%)</th>
+                </tr>
+            </thead>
+
+            <tbody>
+
+                {% for model in model_metrics %}
+                <tr>
+                    <td><strong>{{ model.model }}</strong></td>
+                    <td>{{ "%.2f"|format(model.accuracy) }}</td>
+                    <td>{{ "%.2f"|format(model.f1) }}</td>
+                </tr>
+                {% endfor %}
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+</div>
+
+<div class="footer">
+    MSc Data Science Capstone Project |
+    AI-Based Healthcare Symptom Analysis & Appointment Management
+</div>
+
+</body>
+</html>

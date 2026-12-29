@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Doctor Login</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<div class="container">
+
+    <section class="card">
+
+        <h1>Doctor Login</h1>
+
+        <p>Sign in to access your doctor dashboard.</p>
+
+        {% if error %}
+        <div class="alert">
+            {{ error }}
+        </div>
+        {% endif %}
+
+        <form method="POST">
+            <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+
+            <label>
+                Doctor ID
+                <input
+                    type="text"
+                    name="doctor_id"
+                    placeholder="DOC001"
+                    required
+                    autocomplete="username"
+                >
+            </label>
+
+            <label>
+                Password
+                <input
+                    type="password"
+                    name="password"
+                    required
+                    autocomplete="current-password"
+                >
+            </label>
+
+            <button class="btn" type="submit">
+                Login
+            </button>
+
+        </form>
+
+        <br>
+
+        <a href="/">← Back to Home</a>
+
+    </section>
+
+</div>
+
+</body>
+</html>
